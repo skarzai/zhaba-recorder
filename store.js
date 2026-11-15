@@ -15,6 +15,7 @@ async function run(mode, fn) {
     const tx = d.transaction(STORE, mode), req = fn(tx.objectStore(STORE));
     tx.oncomplete = () => ok(req && req.result);
     tx.onerror = () => no(tx.error);
+    tx.onabort = () => no(tx.error || new Error('aborted'));
   });
 }
 const key = (lang, id) => lang + '|' + id;
