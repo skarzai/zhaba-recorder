@@ -1,0 +1,4946 @@
+{
+ "p": [
+  {
+   "id": "greet",
+   "title": "Greetings",
+   "items": [
+    {
+     "id": "greet.0.p",
+     "en": "Hello (peace be upon you)",
+     "script": "السلام علیکم",
+     "rom": "as-salām alaykum",
+     "tip": "Same phrase in both. Reply: wa alaykum as-salām."
+    },
+    {
+     "id": "greet.1.p",
+     "en": "How are you?",
+     "script": "څنګه یې؟",
+     "rom": "tsənga ye?",
+     "tip": "Pashto also: \"tsə hāl day?\" (what state is it?). Dari also: \"khub hastī?\" (are you well?)."
+    },
+    {
+     "id": "greet.2.p",
+     "en": "I'm fine",
+     "script": "ښه یم",
+     "rom": "ṣha yəm",
+     "tip": "Kandahar says ṣha with a curled-tongue sh. Peshawar says \"kha\"."
+    },
+    {
+     "id": "greet.3.p",
+     "en": "May you not be tired",
+     "script": "ستړی مه شې",
+     "rom": "staṛay ma she",
+     "tip": "The everyday Afghan greeting to someone arriving or working."
+    },
+    {
+     "id": "greet.4.p",
+     "en": "…and may you not be poor (the reply)",
+     "script": "خوار مه شې",
+     "rom": "khwār ma she",
+     "tip": "Dari zinda bāshī (\"may you live\") also works as \"thank you\"."
+    },
+    {
+     "id": "greet.5.p",
+     "en": "Thank you",
+     "script": "مننه",
+     "rom": "manana",
+     "tip": "Pashto speakers also say tashakur."
+    },
+    {
+     "id": "greet.6.p",
+     "en": "Thank you very much",
+     "script": "ډېره مننه",
+     "rom": "ḍēra manana",
+     "tip": ""
+    },
+    {
+     "id": "greet.7.p",
+     "en": "Please",
+     "script": "مهرباني وکه",
+     "rom": "mehrabānī wəka",
+     "tip": "Kandahari says wəka; books write wəkṛa. In Dari, mehrabānī on its own means \"how kind\" and is used as thanks."
+    },
+    {
+     "id": "greet.8.p",
+     "en": "Yes",
+     "script": "هو",
+     "rom": "ho",
+     "tip": ""
+    },
+    {
+     "id": "greet.9.p",
+     "en": "No",
+     "script": "نه",
+     "rom": "na",
+     "tip": "Afghan Dari says nē; Iranian Farsi says na."
+    },
+    {
+     "id": "greet.10.p",
+     "en": "Welcome",
+     "script": "ښه راغلې",
+     "rom": "ṣha rāghle",
+     "tip": ""
+    },
+    {
+     "id": "greet.11.p",
+     "en": "Excuse me / sorry",
+     "script": "بخښنه غواړم",
+     "rom": "bakhṣhəna ghwāṛəm",
+     "tip": ""
+    },
+    {
+     "id": "greet.12.p",
+     "en": "Goodbye",
+     "script": "د خدای په امان",
+     "rom": "da khdāy pə amān",
+     "tip": "Both mean \"in God's protection\"."
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "title": "About me",
+   "items": [
+    {
+     "id": "me.0.p",
+     "en": "What is your name?",
+     "script": "ستا نوم څه دی؟",
+     "rom": "stā num tsə day?",
+     "tip": ""
+    },
+    {
+     "id": "me.1.p",
+     "en": "My name is Ahmad",
+     "script": "زما نوم احمد دی",
+     "rom": "zmā num ahmad day",
+     "tip": "Swap in your own name."
+    },
+    {
+     "id": "me.2.p",
+     "en": "Where are you from?",
+     "script": "ته د کوم ځای یې؟",
+     "rom": "tə da kom dzāy ye?",
+     "tip": "Afghan kujā, Iranian kojā."
+    },
+    {
+     "id": "me.3.p",
+     "en": "I am from Kandahar",
+     "script": "زه د کندهار یم",
+     "rom": "zə da kandahār yəm",
+     "tip": ""
+    },
+    {
+     "id": "me.4.p",
+     "en": "I am Afghan",
+     "script": "زه افغان یم",
+     "rom": "zə afghān yəm",
+     "tip": ""
+    },
+    {
+     "id": "me.5.p",
+     "en": "I live in …",
+     "script": "زه په … کې اوسېږم",
+     "rom": "zə pə … ke osēẓhəm",
+     "tip": ""
+    },
+    {
+     "id": "me.6.p",
+     "en": "I speak a little Pashto / Dari",
+     "script": "زه لږ لږ پښتو وایم",
+     "rom": "zə ləẓh ləẓh paṣhto wāyəm",
+     "tip": "Dari gap zadan (\"to make talk\") is the everyday Afghan verb for speaking."
+    },
+    {
+     "id": "me.7.p",
+     "en": "I don't understand",
+     "script": "نه پوهېږم",
+     "rom": "na pohēẓhəm",
+     "tip": ""
+    },
+    {
+     "id": "me.8.p",
+     "en": "Say it again, please",
+     "script": "بیا یې ووایه",
+     "rom": "byā ye wowāya",
+     "tip": ""
+    },
+    {
+     "id": "me.9.p",
+     "en": "Slowly, slowly",
+     "script": "ورو ورو",
+     "rom": "wro wro",
+     "tip": ""
+    },
+    {
+     "id": "me.10.p",
+     "en": "What does this mean?",
+     "script": "د دې مانا څه ده؟",
+     "rom": "da de mānā tsə da?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "Family",
+   "items": [
+    {
+     "id": "family.0.p",
+     "en": "Mother",
+     "script": "مور",
+     "rom": "mor",
+     "tip": ""
+    },
+    {
+     "id": "family.1.p",
+     "en": "Father",
+     "script": "پلار",
+     "rom": "plār",
+     "tip": ""
+    },
+    {
+     "id": "family.2.p",
+     "en": "Brother",
+     "script": "ورور",
+     "rom": "wror",
+     "tip": "Dari also lāla for an older brother."
+    },
+    {
+     "id": "family.3.p",
+     "en": "Sister",
+     "script": "خور",
+     "rom": "khor",
+     "tip": "The w is silent in speech: khāhar."
+    },
+    {
+     "id": "family.4.p",
+     "en": "Grandfather",
+     "script": "نیکه",
+     "rom": "nīka",
+     "tip": "Afghan kalān = big. Iranian Farsi says bozorg."
+    },
+    {
+     "id": "family.5.p",
+     "en": "Grandmother",
+     "script": "انا",
+     "rom": "anā",
+     "tip": "Many families also say bībī."
+    },
+    {
+     "id": "family.6.p",
+     "en": "Son",
+     "script": "زوی",
+     "rom": "zoy",
+     "tip": ""
+    },
+    {
+     "id": "family.7.p",
+     "en": "Daughter",
+     "script": "لور",
+     "rom": "lur",
+     "tip": ""
+    },
+    {
+     "id": "family.8.p",
+     "en": "Uncle (father's brother)",
+     "script": "تره",
+     "rom": "tra",
+     "tip": ""
+    },
+    {
+     "id": "family.9.p",
+     "en": "Uncle (mother's brother)",
+     "script": "ماما",
+     "rom": "māmā",
+     "tip": ""
+    },
+    {
+     "id": "family.10.p",
+     "en": "Aunt (father's sister)",
+     "script": "ترور",
+     "rom": "trōr",
+     "tip": ""
+    },
+    {
+     "id": "family.11.p",
+     "en": "Aunt (mother's sister)",
+     "script": "خاله",
+     "rom": "khāla",
+     "tip": ""
+    },
+    {
+     "id": "family.12.p",
+     "en": "Child / kid",
+     "script": "ماشوم",
+     "rom": "māshum",
+     "tip": ""
+    },
+    {
+     "id": "family.13.p",
+     "en": "Family",
+     "script": "کورنۍ",
+     "rom": "koranəy",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "num",
+   "title": "Numbers",
+   "items": [
+    {
+     "id": "num.0.p",
+     "en": "One",
+     "script": "یو",
+     "rom": "yaw",
+     "tip": ""
+    },
+    {
+     "id": "num.1.p",
+     "en": "Two",
+     "script": "دوه",
+     "rom": "dwa",
+     "tip": ""
+    },
+    {
+     "id": "num.2.p",
+     "en": "Three",
+     "script": "درې",
+     "rom": "dre",
+     "tip": ""
+    },
+    {
+     "id": "num.3.p",
+     "en": "Four",
+     "script": "څلور",
+     "rom": "tsalor",
+     "tip": ""
+    },
+    {
+     "id": "num.4.p",
+     "en": "Five",
+     "script": "پنځه",
+     "rom": "pindzə",
+     "tip": ""
+    },
+    {
+     "id": "num.5.p",
+     "en": "Six",
+     "script": "شپږ",
+     "rom": "shpaẓh",
+     "tip": ""
+    },
+    {
+     "id": "num.6.p",
+     "en": "Seven",
+     "script": "اووه",
+     "rom": "owə",
+     "tip": ""
+    },
+    {
+     "id": "num.7.p",
+     "en": "Eight",
+     "script": "اته",
+     "rom": "atə",
+     "tip": ""
+    },
+    {
+     "id": "num.8.p",
+     "en": "Nine",
+     "script": "نهه",
+     "rom": "nəhə",
+     "tip": ""
+    },
+    {
+     "id": "num.9.p",
+     "en": "Ten",
+     "script": "لس",
+     "rom": "las",
+     "tip": ""
+    },
+    {
+     "id": "num.10.p",
+     "en": "Twenty",
+     "script": "شل",
+     "rom": "shəl",
+     "tip": ""
+    },
+    {
+     "id": "num.11.p",
+     "en": "Hundred",
+     "script": "سل",
+     "rom": "səl",
+     "tip": ""
+    },
+    {
+     "id": "num.12.p",
+     "en": "How much is it?",
+     "script": "دا په څو دی؟",
+     "rom": "dā pə tso day?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & tea",
+   "items": [
+    {
+     "id": "food.0.p",
+     "en": "Water",
+     "script": "اوبه",
+     "rom": "obə",
+     "tip": "Afghan Dari says āw. Iranian Farsi says āb."
+    },
+    {
+     "id": "food.1.p",
+     "en": "Bread",
+     "script": "ډوډۍ",
+     "rom": "ḍoḍəy",
+     "tip": "Pashto ḍoḍəy also means \"a meal\"."
+    },
+    {
+     "id": "food.2.p",
+     "en": "Tea",
+     "script": "چای",
+     "rom": "chāy",
+     "tip": ""
+    },
+    {
+     "id": "food.3.p",
+     "en": "Green tea",
+     "script": "شنه چای",
+     "rom": "shna chāy",
+     "tip": ""
+    },
+    {
+     "id": "food.4.p",
+     "en": "Rice",
+     "script": "وريجې",
+     "rom": "wrīje",
+     "tip": ""
+    },
+    {
+     "id": "food.5.p",
+     "en": "Meat",
+     "script": "غوښه",
+     "rom": "ghwaṣha",
+     "tip": ""
+    },
+    {
+     "id": "food.6.p",
+     "en": "Pomegranate",
+     "script": "انار",
+     "rom": "anār",
+     "tip": "Kandahar is famous for them."
+    },
+    {
+     "id": "food.7.p",
+     "en": "Grapes",
+     "script": "انګور",
+     "rom": "angūr",
+     "tip": ""
+    },
+    {
+     "id": "food.8.p",
+     "en": "Have you eaten?",
+     "script": "ډوډۍ دې وخوړه؟",
+     "rom": "ḍoḍəy de wəkhwaṛa?",
+     "tip": ""
+    },
+    {
+     "id": "food.9.p",
+     "en": "I'm hungry",
+     "script": "وږی یم",
+     "rom": "wəẓhay yəm",
+     "tip": "Pashto: a woman says wəẓhe yəm."
+    },
+    {
+     "id": "food.10.p",
+     "en": "I'm full",
+     "script": "موړ یم",
+     "rom": "moṛ yəm",
+     "tip": "Afghan sēr keeps the ē. Iranian says sir."
+    },
+    {
+     "id": "food.11.p",
+     "en": "It's delicious",
+     "script": "خوندور دی",
+     "rom": "khwandawar day",
+     "tip": ""
+    },
+    {
+     "id": "food.12.p",
+     "en": "Eat! (offering)",
+     "script": "وخوره",
+     "rom": "wəkhra",
+     "tip": ""
+    },
+    {
+     "id": "food.13.p",
+     "en": "Enough, thank you",
+     "script": "بس دی، مننه",
+     "rom": "bas day, manana",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "title": "Questions",
+   "items": [
+    {
+     "id": "q.0.p",
+     "en": "What?",
+     "script": "څه؟",
+     "rom": "tsə?",
+     "tip": ""
+    },
+    {
+     "id": "q.1.p",
+     "en": "Who?",
+     "script": "څوک؟",
+     "rom": "tsok?",
+     "tip": ""
+    },
+    {
+     "id": "q.2.p",
+     "en": "Where?",
+     "script": "چېرته؟",
+     "rom": "chērta?",
+     "tip": ""
+    },
+    {
+     "id": "q.3.p",
+     "en": "When?",
+     "script": "کله؟",
+     "rom": "kəla?",
+     "tip": ""
+    },
+    {
+     "id": "q.4.p",
+     "en": "Why?",
+     "script": "ولې؟",
+     "rom": "wəle?",
+     "tip": ""
+    },
+    {
+     "id": "q.5.p",
+     "en": "How?",
+     "script": "څنګه؟",
+     "rom": "tsənga?",
+     "tip": ""
+    },
+    {
+     "id": "q.6.p",
+     "en": "How much / how many?",
+     "script": "څومره؟",
+     "rom": "tsomra?",
+     "tip": ""
+    },
+    {
+     "id": "q.7.p",
+     "en": "Which?",
+     "script": "کوم؟",
+     "rom": "kom?",
+     "tip": ""
+    },
+    {
+     "id": "q.8.p",
+     "en": "What is this?",
+     "script": "دا څه دي؟",
+     "rom": "dā tsə di?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "title": "Home & places",
+   "items": [
+    {
+     "id": "place.0.p",
+     "en": "Home / house",
+     "script": "کور",
+     "rom": "kor",
+     "tip": ""
+    },
+    {
+     "id": "place.1.p",
+     "en": "Door / gate",
+     "script": "دروازه",
+     "rom": "darwāza",
+     "tip": ""
+    },
+    {
+     "id": "place.2.p",
+     "en": "Market",
+     "script": "بازار",
+     "rom": "bāzār",
+     "tip": ""
+    },
+    {
+     "id": "place.3.p",
+     "en": "Mosque",
+     "script": "جومات",
+     "rom": "jumāt",
+     "tip": ""
+    },
+    {
+     "id": "place.4.p",
+     "en": "City",
+     "script": "ښار",
+     "rom": "ṣhār",
+     "tip": ""
+    },
+    {
+     "id": "place.5.p",
+     "en": "Village",
+     "script": "کلی",
+     "rom": "kəlay",
+     "tip": ""
+    },
+    {
+     "id": "place.6.p",
+     "en": "Road",
+     "script": "سړک",
+     "rom": "saṛak",
+     "tip": "Afghan Dari sarak. Iranian Farsi says khiyābān."
+    },
+    {
+     "id": "place.7.p",
+     "en": "School",
+     "script": "مکتب",
+     "rom": "maktab",
+     "tip": "Everyone says maktab. Formal Pashto writes ṣhowundzay."
+    },
+    {
+     "id": "place.8.p",
+     "en": "Where is the bathroom?",
+     "script": "تشناب چېرته دی؟",
+     "rom": "tashnāb chērta day?",
+     "tip": ""
+    },
+    {
+     "id": "place.9.p",
+     "en": "Let's go home",
+     "script": "کور ته ځو",
+     "rom": "kor ta dzo",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "verbs",
+   "title": "Everyday verbs",
+   "items": [
+    {
+     "id": "verbs.0.p",
+     "en": "I go",
+     "script": "زه ځم",
+     "rom": "zə dzəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.1.p",
+     "en": "I come",
+     "script": "زه راځم",
+     "rom": "zə rādzəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.2.p",
+     "en": "I eat",
+     "script": "زه خورم",
+     "rom": "zə khurəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.3.p",
+     "en": "I drink",
+     "script": "زه څښم",
+     "rom": "zə tsəṣhəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.4.p",
+     "en": "I want",
+     "script": "زه غواړم",
+     "rom": "zə ghwāṛəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.5.p",
+     "en": "I see",
+     "script": "زه وینم",
+     "rom": "zə winəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.6.p",
+     "en": "I know (a person)",
+     "script": "زه پېژنم",
+     "rom": "zə pēzhanəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.7.p",
+     "en": "I speak",
+     "script": "زه خبرې کوم",
+     "rom": "zə khabare kawəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.8.p",
+     "en": "I have",
+     "script": "زه لرم",
+     "rom": "zə larəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.9.p",
+     "en": "I work",
+     "script": "زه کار کوم",
+     "rom": "zə kār kawəm",
+     "tip": ""
+    },
+    {
+     "id": "verbs.10.p",
+     "en": "I sleep",
+     "script": "زه بیده کېږم",
+     "rom": "zə bīdə kēẓhəm",
+     "tip": "Pashto: Kandahar says bīdə; written Pashto has wīdə (ویده)."
+    }
+   ]
+  },
+  {
+   "id": "talk",
+   "title": "Small talk",
+   "items": [
+    {
+     "id": "talk.0.p",
+     "en": "I love you",
+     "script": "زه تا سره مینه لرم",
+     "rom": "zə tā sara mina larəm",
+     "tip": ""
+    },
+    {
+     "id": "talk.1.p",
+     "en": "I'm tired",
+     "script": "ستړی یم",
+     "rom": "staṛay yəm",
+     "tip": "Pashto: a woman says staṛe yəm."
+    },
+    {
+     "id": "talk.2.p",
+     "en": "Very good",
+     "script": "ډېر ښه",
+     "rom": "ḍēr ṣha",
+     "tip": ""
+    },
+    {
+     "id": "talk.3.p",
+     "en": "No problem",
+     "script": "هېڅ خبره نه ده",
+     "rom": "hēts khabara na da",
+     "tip": "Afghan nēst keeps the ē. Iranian says nist."
+    },
+    {
+     "id": "talk.4.p",
+     "en": "Of course",
+     "script": "هو، ولې نه",
+     "rom": "ho, wəle na",
+     "tip": ""
+    },
+    {
+     "id": "talk.5.p",
+     "en": "Really?",
+     "script": "رښتیا؟",
+     "rom": "raṣhtyā?",
+     "tip": "Dari literally: \"are you telling the truth?\""
+    },
+    {
+     "id": "talk.6.p",
+     "en": "God willing",
+     "script": "ان شاء الله",
+     "rom": "inshā'allāh",
+     "tip": ""
+    },
+    {
+     "id": "talk.7.p",
+     "en": "Congratulations",
+     "script": "مبارک شه",
+     "rom": "mubārak sha",
+     "tip": ""
+    },
+    {
+     "id": "talk.8.p",
+     "en": "Happy Eid",
+     "script": "اختر مو مبارک شه",
+     "rom": "akhtar mo mubārak sha",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "Time",
+   "items": [
+    {
+     "id": "time.0.p",
+     "en": "Today",
+     "script": "نن",
+     "rom": "nən",
+     "tip": ""
+    },
+    {
+     "id": "time.1.p",
+     "en": "Tomorrow",
+     "script": "سبا",
+     "rom": "sabā",
+     "tip": ""
+    },
+    {
+     "id": "time.2.p",
+     "en": "Yesterday",
+     "script": "پرون",
+     "rom": "parūn",
+     "tip": ""
+    },
+    {
+     "id": "time.3.p",
+     "en": "Now",
+     "script": "اوس",
+     "rom": "os",
+     "tip": ""
+    },
+    {
+     "id": "time.4.p",
+     "en": "Morning",
+     "script": "سهار",
+     "rom": "sahār",
+     "tip": ""
+    },
+    {
+     "id": "time.5.p",
+     "en": "Night",
+     "script": "شپه",
+     "rom": "shpa",
+     "tip": ""
+    },
+    {
+     "id": "time.6.p",
+     "en": "Day",
+     "script": "ورځ",
+     "rom": "wradz",
+     "tip": ""
+    },
+    {
+     "id": "time.7.p",
+     "en": "Week",
+     "script": "اونۍ",
+     "rom": "onəy",
+     "tip": ""
+    },
+    {
+     "id": "time.8.p",
+     "en": "Good morning",
+     "script": "سهار مو په خیر",
+     "rom": "sahār mo pə khayr",
+     "tip": ""
+    },
+    {
+     "id": "time.9.p",
+     "en": "Good night",
+     "script": "شپه مو په خیر",
+     "rom": "shpa mo pə khayr",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "num2",
+   "title": "Bigger numbers",
+   "items": [
+    {
+     "id": "num2.0.p",
+     "en": "Eleven",
+     "script": "یوولس",
+     "rom": "yawolas",
+     "tip": ""
+    },
+    {
+     "id": "num2.1.p",
+     "en": "Twelve",
+     "script": "دوولس",
+     "rom": "dolas",
+     "tip": ""
+    },
+    {
+     "id": "num2.2.p",
+     "en": "Fifteen",
+     "script": "پنځلس",
+     "rom": "pindzəlas",
+     "tip": ""
+    },
+    {
+     "id": "num2.3.p",
+     "en": "Twenty-five",
+     "script": "پنځه ویشت",
+     "rom": "pindzə wisht",
+     "tip": ""
+    },
+    {
+     "id": "num2.4.p",
+     "en": "Thirty",
+     "script": "دېرش",
+     "rom": "dērsh",
+     "tip": ""
+    },
+    {
+     "id": "num2.5.p",
+     "en": "Forty",
+     "script": "څلوېښت",
+     "rom": "tsalwēṣht",
+     "tip": ""
+    },
+    {
+     "id": "num2.6.p",
+     "en": "Fifty",
+     "script": "پنځوس",
+     "rom": "pandzos",
+     "tip": ""
+    },
+    {
+     "id": "num2.7.p",
+     "en": "Sixty",
+     "script": "شپېته",
+     "rom": "shpēta",
+     "tip": ""
+    },
+    {
+     "id": "num2.8.p",
+     "en": "Seventy",
+     "script": "اویا",
+     "rom": "awyā",
+     "tip": ""
+    },
+    {
+     "id": "num2.9.p",
+     "en": "Eighty",
+     "script": "اتیا",
+     "rom": "atyā",
+     "tip": ""
+    },
+    {
+     "id": "num2.10.p",
+     "en": "Ninety",
+     "script": "نوي",
+     "rom": "nawi",
+     "tip": ""
+    },
+    {
+     "id": "num2.11.p",
+     "en": "Thousand",
+     "script": "زر",
+     "rom": "zər",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "days",
+   "title": "Days & dates",
+   "items": [
+    {
+     "id": "days.0.p",
+     "en": "Saturday",
+     "script": "شنبه",
+     "rom": "shamba",
+     "tip": ""
+    },
+    {
+     "id": "days.1.p",
+     "en": "Sunday",
+     "script": "یکشنبه",
+     "rom": "yakshamba",
+     "tip": ""
+    },
+    {
+     "id": "days.2.p",
+     "en": "Monday",
+     "script": "دوشنبه",
+     "rom": "doshamba",
+     "tip": ""
+    },
+    {
+     "id": "days.3.p",
+     "en": "Tuesday",
+     "script": "سه شنبه",
+     "rom": "seshamba",
+     "tip": ""
+    },
+    {
+     "id": "days.4.p",
+     "en": "Wednesday",
+     "script": "چهارشنبه",
+     "rom": "chārshamba",
+     "tip": ""
+    },
+    {
+     "id": "days.5.p",
+     "en": "Thursday",
+     "script": "پنجشنبه",
+     "rom": "panjshamba",
+     "tip": ""
+    },
+    {
+     "id": "days.6.p",
+     "en": "Friday",
+     "script": "جمعه",
+     "rom": "juma",
+     "tip": ""
+    },
+    {
+     "id": "days.7.p",
+     "en": "Month",
+     "script": "میاشت",
+     "rom": "miyāsht",
+     "tip": ""
+    },
+    {
+     "id": "days.8.p",
+     "en": "Year",
+     "script": "کال",
+     "rom": "kāl",
+     "tip": ""
+    },
+    {
+     "id": "days.9.p",
+     "en": "What day is it today?",
+     "script": "نن څه ورځ ده؟",
+     "rom": "nən tsə wradz da?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "title": "Colours",
+   "items": [
+    {
+     "id": "colour.0.p",
+     "en": "Red",
+     "script": "سور",
+     "rom": "sur",
+     "tip": ""
+    },
+    {
+     "id": "colour.1.p",
+     "en": "Green",
+     "script": "شین",
+     "rom": "shin",
+     "tip": "Pashto shin also means blue."
+    },
+    {
+     "id": "colour.2.p",
+     "en": "Blue",
+     "script": "آسماني",
+     "rom": "āsmānī",
+     "tip": ""
+    },
+    {
+     "id": "colour.3.p",
+     "en": "Black",
+     "script": "تور",
+     "rom": "tor",
+     "tip": ""
+    },
+    {
+     "id": "colour.4.p",
+     "en": "White",
+     "script": "سپین",
+     "rom": "spin",
+     "tip": "Afghan safēd keeps the ē. Iranian says sefid."
+    },
+    {
+     "id": "colour.5.p",
+     "en": "Yellow",
+     "script": "ژېړ",
+     "rom": "zhēṛ",
+     "tip": ""
+    },
+    {
+     "id": "colour.6.p",
+     "en": "Brown",
+     "script": "نسواري",
+     "rom": "naswārī",
+     "tip": ""
+    },
+    {
+     "id": "colour.7.p",
+     "en": "What colour is it?",
+     "script": "څه رنګ دی؟",
+     "rom": "tsə rang day?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "Body & health",
+   "items": [
+    {
+     "id": "body.0.p",
+     "en": "Head",
+     "script": "سر",
+     "rom": "sar",
+     "tip": ""
+    },
+    {
+     "id": "body.1.p",
+     "en": "Eye",
+     "script": "سترګه",
+     "rom": "stərga",
+     "tip": ""
+    },
+    {
+     "id": "body.2.p",
+     "en": "Ear",
+     "script": "غوږ",
+     "rom": "ghwaẓh",
+     "tip": ""
+    },
+    {
+     "id": "body.3.p",
+     "en": "Mouth",
+     "script": "خوله",
+     "rom": "khula",
+     "tip": ""
+    },
+    {
+     "id": "body.4.p",
+     "en": "Hand",
+     "script": "لاس",
+     "rom": "lās",
+     "tip": ""
+    },
+    {
+     "id": "body.5.p",
+     "en": "Foot / leg",
+     "script": "پښه",
+     "rom": "pṣha",
+     "tip": ""
+    },
+    {
+     "id": "body.6.p",
+     "en": "Heart",
+     "script": "زړه",
+     "rom": "zṛə",
+     "tip": ""
+    },
+    {
+     "id": "body.7.p",
+     "en": "Stomach",
+     "script": "ګېډه",
+     "rom": "gēḍa",
+     "tip": ""
+    },
+    {
+     "id": "body.8.p",
+     "en": "Tooth",
+     "script": "غاښ",
+     "rom": "ghāṣh",
+     "tip": ""
+    },
+    {
+     "id": "body.9.p",
+     "en": "I'm sick",
+     "script": "ناروغ یم",
+     "rom": "nārogh yəm",
+     "tip": "Pashto: a woman says nāroghe yəm."
+    },
+    {
+     "id": "body.10.p",
+     "en": "My head hurts",
+     "script": "سر مې خوږېږي",
+     "rom": "sar me khwaẓhēẓhi",
+     "tip": ""
+    },
+    {
+     "id": "body.11.p",
+     "en": "Doctor",
+     "script": "ډاکټر",
+     "rom": "ḍākṭar",
+     "tip": "Afghan dāktar. Iranian says doktor."
+    },
+    {
+     "id": "body.12.p",
+     "en": "Hospital",
+     "script": "شفاخانه",
+     "rom": "shifākhāna",
+     "tip": "Spoken in both. Formal Pashto writes roghtun; Iranian says bimārestān."
+    },
+    {
+     "id": "body.13.p",
+     "en": "Medicine",
+     "script": "دوا",
+     "rom": "dawā",
+     "tip": "Formal Pashto writes darmal."
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "Weather & seasons",
+   "items": [
+    {
+     "id": "weather.0.p",
+     "en": "Weather",
+     "script": "هوا",
+     "rom": "hawā",
+     "tip": ""
+    },
+    {
+     "id": "weather.1.p",
+     "en": "Hot",
+     "script": "ګرم",
+     "rom": "garm",
+     "tip": ""
+    },
+    {
+     "id": "weather.2.p",
+     "en": "Cold",
+     "script": "یخ",
+     "rom": "yakh",
+     "tip": "Afghan khunuk means cold. In Iran it means cool."
+    },
+    {
+     "id": "weather.3.p",
+     "en": "Rain",
+     "script": "باران",
+     "rom": "bārān",
+     "tip": ""
+    },
+    {
+     "id": "weather.4.p",
+     "en": "Snow",
+     "script": "واوره",
+     "rom": "wāwra",
+     "tip": ""
+    },
+    {
+     "id": "weather.5.p",
+     "en": "Sun",
+     "script": "لمر",
+     "rom": "lmar",
+     "tip": ""
+    },
+    {
+     "id": "weather.6.p",
+     "en": "Wind",
+     "script": "باد",
+     "rom": "bād",
+     "tip": ""
+    },
+    {
+     "id": "weather.7.p",
+     "en": "It's cold today",
+     "script": "نن یخ دی",
+     "rom": "nən yakh day",
+     "tip": ""
+    },
+    {
+     "id": "weather.8.p",
+     "en": "It's raining",
+     "script": "باران ورېږي",
+     "rom": "bārān warēẓhi",
+     "tip": ""
+    },
+    {
+     "id": "weather.9.p",
+     "en": "Spring",
+     "script": "پسرلی",
+     "rom": "psarlay",
+     "tip": ""
+    },
+    {
+     "id": "weather.10.p",
+     "en": "Summer",
+     "script": "اوړی",
+     "rom": "oṛay",
+     "tip": ""
+    },
+    {
+     "id": "weather.11.p",
+     "en": "Autumn",
+     "script": "منی",
+     "rom": "manay",
+     "tip": "Afghan khazān. Iranian says pāyiz."
+    },
+    {
+     "id": "weather.12.p",
+     "en": "Winter",
+     "script": "ژمی",
+     "rom": "zhəmay",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "title": "Directions & travel",
+   "items": [
+    {
+     "id": "travel.0.p",
+     "en": "Right",
+     "script": "ښی",
+     "rom": "ṣhay",
+     "tip": ""
+    },
+    {
+     "id": "travel.1.p",
+     "en": "Left",
+     "script": "کیڼ",
+     "rom": "kīṇ",
+     "tip": ""
+    },
+    {
+     "id": "travel.2.p",
+     "en": "Straight ahead",
+     "script": "مخامخ",
+     "rom": "mukhāmakh",
+     "tip": ""
+    },
+    {
+     "id": "travel.3.p",
+     "en": "Here",
+     "script": "دلته",
+     "rom": "dəlta",
+     "tip": ""
+    },
+    {
+     "id": "travel.4.p",
+     "en": "There",
+     "script": "هلته",
+     "rom": "həlta",
+     "tip": ""
+    },
+    {
+     "id": "travel.5.p",
+     "en": "Near",
+     "script": "نږدې",
+     "rom": "nəẓhde",
+     "tip": ""
+    },
+    {
+     "id": "travel.6.p",
+     "en": "Far",
+     "script": "لرې",
+     "rom": "lire",
+     "tip": ""
+    },
+    {
+     "id": "travel.7.p",
+     "en": "Go right",
+     "script": "ښي لاس ته لاړ شه",
+     "rom": "ṣhi lās ta lāṛ sha",
+     "tip": ""
+    },
+    {
+     "id": "travel.8.p",
+     "en": "Car",
+     "script": "موټر",
+     "rom": "moṭar",
+     "tip": ""
+    },
+    {
+     "id": "travel.9.p",
+     "en": "Plane",
+     "script": "طیاره",
+     "rom": "tayāra",
+     "tip": "Formal Pashto writes alwətka."
+    },
+    {
+     "id": "travel.10.p",
+     "en": "Ticket",
+     "script": "ټکټ",
+     "rom": "ṭikəṭ",
+     "tip": ""
+    },
+    {
+     "id": "travel.11.p",
+     "en": "I'm going to Kabul",
+     "script": "زه کابل ته ځم",
+     "rom": "zə kābul ta dzəm",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "title": "Shopping",
+   "items": [
+    {
+     "id": "shop.0.p",
+     "en": "Money",
+     "script": "پیسې",
+     "rom": "paise",
+     "tip": ""
+    },
+    {
+     "id": "shop.1.p",
+     "en": "Price",
+     "script": "قیمت",
+     "rom": "qīmat",
+     "tip": ""
+    },
+    {
+     "id": "shop.2.p",
+     "en": "Expensive",
+     "script": "ګران",
+     "rom": "grān",
+     "tip": ""
+    },
+    {
+     "id": "shop.3.p",
+     "en": "Cheap",
+     "script": "ارزان",
+     "rom": "arzān",
+     "tip": ""
+    },
+    {
+     "id": "shop.4.p",
+     "en": "Too expensive!",
+     "script": "ډېر ګران دی!",
+     "rom": "ḍēr grān day!",
+     "tip": ""
+    },
+    {
+     "id": "shop.5.p",
+     "en": "Bring the price down a little",
+     "script": "لږ یې کم که",
+     "rom": "ləẓh ye kam ka",
+     "tip": ""
+    },
+    {
+     "id": "shop.6.p",
+     "en": "Do you have …?",
+     "script": "… لرې؟",
+     "rom": "… lare?",
+     "tip": ""
+    },
+    {
+     "id": "shop.7.p",
+     "en": "I'll take it",
+     "script": "اخلم یې",
+     "rom": "akhləm ye",
+     "tip": ""
+    },
+    {
+     "id": "shop.8.p",
+     "en": "Clothes",
+     "script": "کالي",
+     "rom": "kālī",
+     "tip": ""
+    },
+    {
+     "id": "shop.9.p",
+     "en": "Shoes",
+     "script": "بوټونه",
+     "rom": "būṭuna",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Work & study",
+   "items": [
+    {
+     "id": "work.0.p",
+     "en": "Work",
+     "script": "کار",
+     "rom": "kār",
+     "tip": ""
+    },
+    {
+     "id": "work.1.p",
+     "en": "Teacher",
+     "script": "معلم",
+     "rom": "mālim",
+     "tip": "Formal Pashto writes ṣhowunkay."
+    },
+    {
+     "id": "work.2.p",
+     "en": "Student",
+     "script": "شاګرد",
+     "rom": "shāgərd",
+     "tip": "Formal Pashto writes zdakawunkay."
+    },
+    {
+     "id": "work.3.p",
+     "en": "University",
+     "script": "پوهنتون",
+     "rom": "pohantun",
+     "tip": ""
+    },
+    {
+     "id": "work.4.p",
+     "en": "Book",
+     "script": "کتاب",
+     "rom": "kitāb",
+     "tip": ""
+    },
+    {
+     "id": "work.5.p",
+     "en": "Pen",
+     "script": "قلم",
+     "rom": "qalam",
+     "tip": ""
+    },
+    {
+     "id": "work.6.p",
+     "en": "Office",
+     "script": "دفتر",
+     "rom": "daftar",
+     "tip": ""
+    },
+    {
+     "id": "work.7.p",
+     "en": "What do you do?",
+     "script": "ته څه کار کوې؟",
+     "rom": "tə tsə kār kawe?",
+     "tip": ""
+    },
+    {
+     "id": "work.8.p",
+     "en": "I'm a university student",
+     "script": "زه د پوهنتون محصل یم",
+     "rom": "zə da pohantun muhassil yəm",
+     "tip": ""
+    },
+    {
+     "id": "work.9.p",
+     "en": "I work in an office",
+     "script": "زه په دفتر کې کار کوم",
+     "rom": "zə pə daftar ke kār kawəm",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "occasion",
+   "title": "Occasions & faith",
+   "items": [
+    {
+     "id": "occasion.0.p",
+     "en": "Wedding",
+     "script": "واده",
+     "rom": "wāda",
+     "tip": ""
+    },
+    {
+     "id": "occasion.1.p",
+     "en": "Engagement",
+     "script": "کوژده",
+     "rom": "kozhda",
+     "tip": ""
+    },
+    {
+     "id": "occasion.2.p",
+     "en": "Guest",
+     "script": "مېلمه",
+     "rom": "mēlma",
+     "tip": ""
+    },
+    {
+     "id": "occasion.3.p",
+     "en": "Prayer",
+     "script": "لمونځ",
+     "rom": "lmundz",
+     "tip": ""
+    },
+    {
+     "id": "occasion.4.p",
+     "en": "Fasting",
+     "script": "روژه",
+     "rom": "rozha",
+     "tip": ""
+    },
+    {
+     "id": "occasion.5.p",
+     "en": "May God forgive him/her (condolence)",
+     "script": "خدای دې وبخښي",
+     "rom": "khdāy de wəbakhṣhi",
+     "tip": "Said on hearing of a death."
+    },
+    {
+     "id": "occasion.6.p",
+     "en": "Happy New Year (Nawrōz)",
+     "script": "نوی کال مو مبارک شه",
+     "rom": "nəway kāl mo mubārak sha",
+     "tip": "Afghan New Year is 21 March."
+    },
+    {
+     "id": "occasion.7.p",
+     "en": "Wedding congratulations",
+     "script": "واده مو مبارک شه",
+     "rom": "wāda mo mubārak sha",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "title": "Feelings",
+   "items": [
+    {
+     "id": "feel.0.p",
+     "en": "I'm happy",
+     "script": "زه خوشحاله یم",
+     "rom": "zə khushhāla yəm",
+     "tip": ""
+    },
+    {
+     "id": "feel.1.p",
+     "en": "I'm sad",
+     "script": "زه خفه یم",
+     "rom": "zə khapa yəm",
+     "tip": ""
+    },
+    {
+     "id": "feel.2.p",
+     "en": "I'm angry",
+     "script": "زه په غوسه یم",
+     "rom": "zə pə ghussa yəm",
+     "tip": ""
+    },
+    {
+     "id": "feel.3.p",
+     "en": "I'm scared",
+     "script": "زه ډارېږم",
+     "rom": "zə ḍārēẓhəm",
+     "tip": ""
+    },
+    {
+     "id": "feel.4.p",
+     "en": "I'm worried",
+     "script": "پرېشانه یم",
+     "rom": "parēshāna yəm",
+     "tip": ""
+    },
+    {
+     "id": "feel.5.p",
+     "en": "Don't worry",
+     "script": "غم مه کوه",
+     "rom": "gham ma kawa",
+     "tip": "Dari literally: \"don't eat sorrow\"."
+    },
+    {
+     "id": "feel.6.p",
+     "en": "I'm bored",
+     "script": "زړه مې تنګ دی",
+     "rom": "zṛə me tang day",
+     "tip": "Both literally: \"my heart is tight\". Dari also uses it for \"I miss you\": dilum barēt tang shuda."
+    }
+   ]
+  }
+ ],
+ "d": [
+  {
+   "id": "greet",
+   "title": "Greetings",
+   "items": [
+    {
+     "id": "greet.0.d",
+     "en": "Hello (peace be upon you)",
+     "script": "سلام علیکم",
+     "rom": "salām alaykum",
+     "tip": "Same phrase in both. Reply: wa alaykum as-salām."
+    },
+    {
+     "id": "greet.1.d",
+     "en": "How are you?",
+     "script": "چطور هستی؟",
+     "rom": "chetor hastī?",
+     "tip": "Pashto also: \"tsə hāl day?\" (what state is it?). Dari also: \"khub hastī?\" (are you well?)."
+    },
+    {
+     "id": "greet.2.d",
+     "en": "I'm fine",
+     "script": "خوب هستم",
+     "rom": "khub hastum",
+     "tip": "Kandahar says ṣha with a curled-tongue sh. Peshawar says \"kha\"."
+    },
+    {
+     "id": "greet.3.d",
+     "en": "May you not be tired",
+     "script": "مانده نباشی",
+     "rom": "mānda nabāshī",
+     "tip": "The everyday Afghan greeting to someone arriving or working."
+    },
+    {
+     "id": "greet.4.d",
+     "en": "…and may you not be poor (the reply)",
+     "script": "زنده باشی",
+     "rom": "zinda bāshī",
+     "tip": "Dari zinda bāshī (\"may you live\") also works as \"thank you\"."
+    },
+    {
+     "id": "greet.5.d",
+     "en": "Thank you",
+     "script": "تشکر",
+     "rom": "tashakur",
+     "tip": "Pashto speakers also say tashakur."
+    },
+    {
+     "id": "greet.6.d",
+     "en": "Thank you very much",
+     "script": "بسیار تشکر",
+     "rom": "bisyār tashakur",
+     "tip": ""
+    },
+    {
+     "id": "greet.7.d",
+     "en": "Please",
+     "script": "لطفاً",
+     "rom": "lutfan",
+     "tip": "Kandahari says wəka; books write wəkṛa. In Dari, mehrabānī on its own means \"how kind\" and is used as thanks."
+    },
+    {
+     "id": "greet.8.d",
+     "en": "Yes",
+     "script": "بلی",
+     "rom": "balē",
+     "tip": ""
+    },
+    {
+     "id": "greet.9.d",
+     "en": "No",
+     "script": "نه",
+     "rom": "nē",
+     "tip": "Afghan Dari says nē; Iranian Farsi says na."
+    },
+    {
+     "id": "greet.10.d",
+     "en": "Welcome",
+     "script": "خوش آمدید",
+     "rom": "khush āmadēd",
+     "tip": ""
+    },
+    {
+     "id": "greet.11.d",
+     "en": "Excuse me / sorry",
+     "script": "ببخشید",
+     "rom": "bubakhshēd",
+     "tip": ""
+    },
+    {
+     "id": "greet.12.d",
+     "en": "Goodbye",
+     "script": "خدا حافظ",
+     "rom": "khudā hāfiz",
+     "tip": "Both mean \"in God's protection\"."
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "title": "About me",
+   "items": [
+    {
+     "id": "me.0.d",
+     "en": "What is your name?",
+     "script": "نامت چیست؟",
+     "rom": "nāmet chīst?",
+     "tip": ""
+    },
+    {
+     "id": "me.1.d",
+     "en": "My name is Ahmad",
+     "script": "نامم احمد است",
+     "rom": "nāmum ahmad ast",
+     "tip": "Swap in your own name."
+    },
+    {
+     "id": "me.2.d",
+     "en": "Where are you from?",
+     "script": "از کجا هستی؟",
+     "rom": "az kujā hastī?",
+     "tip": "Afghan kujā, Iranian kojā."
+    },
+    {
+     "id": "me.3.d",
+     "en": "I am from Kandahar",
+     "script": "من از کندهار هستم",
+     "rom": "man az kandahār hastum",
+     "tip": ""
+    },
+    {
+     "id": "me.4.d",
+     "en": "I am Afghan",
+     "script": "من افغان هستم",
+     "rom": "man afghān hastum",
+     "tip": ""
+    },
+    {
+     "id": "me.5.d",
+     "en": "I live in …",
+     "script": "من در … زندگی می‌کنم",
+     "rom": "man dar … zindagī mēkunum",
+     "tip": ""
+    },
+    {
+     "id": "me.6.d",
+     "en": "I speak a little Pashto / Dari",
+     "script": "من یک کم دری گپ می‌زنم",
+     "rom": "man yak kam darī gap mēzanum",
+     "tip": "Dari gap zadan (\"to make talk\") is the everyday Afghan verb for speaking."
+    },
+    {
+     "id": "me.7.d",
+     "en": "I don't understand",
+     "script": "نمی‌فهمم",
+     "rom": "namēfahmum",
+     "tip": ""
+    },
+    {
+     "id": "me.8.d",
+     "en": "Say it again, please",
+     "script": "یک بار دیگه بگو",
+     "rom": "yak bār dīga bugō",
+     "tip": ""
+    },
+    {
+     "id": "me.9.d",
+     "en": "Slowly, slowly",
+     "script": "آهسته آهسته",
+     "rom": "āhista āhista",
+     "tip": ""
+    },
+    {
+     "id": "me.10.d",
+     "en": "What does this mean?",
+     "script": "این چی معنی داره؟",
+     "rom": "īn chī ma'nī dāra?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "Family",
+   "items": [
+    {
+     "id": "family.0.d",
+     "en": "Mother",
+     "script": "مادر",
+     "rom": "mādar",
+     "tip": ""
+    },
+    {
+     "id": "family.1.d",
+     "en": "Father",
+     "script": "پدر",
+     "rom": "padar",
+     "tip": ""
+    },
+    {
+     "id": "family.2.d",
+     "en": "Brother",
+     "script": "برادر",
+     "rom": "birādar",
+     "tip": "Dari also lāla for an older brother."
+    },
+    {
+     "id": "family.3.d",
+     "en": "Sister",
+     "script": "خواهر",
+     "rom": "khwāhar",
+     "tip": "The w is silent in speech: khāhar."
+    },
+    {
+     "id": "family.4.d",
+     "en": "Grandfather",
+     "script": "پدرکلان",
+     "rom": "padar-kalān",
+     "tip": "Afghan kalān = big. Iranian Farsi says bozorg."
+    },
+    {
+     "id": "family.5.d",
+     "en": "Grandmother",
+     "script": "مادرکلان",
+     "rom": "mādar-kalān",
+     "tip": "Many families also say bībī."
+    },
+    {
+     "id": "family.6.d",
+     "en": "Son",
+     "script": "پسر",
+     "rom": "pisar",
+     "tip": ""
+    },
+    {
+     "id": "family.7.d",
+     "en": "Daughter",
+     "script": "دختر",
+     "rom": "dukhtar",
+     "tip": ""
+    },
+    {
+     "id": "family.8.d",
+     "en": "Uncle (father's brother)",
+     "script": "کاکا",
+     "rom": "kākā",
+     "tip": ""
+    },
+    {
+     "id": "family.9.d",
+     "en": "Uncle (mother's brother)",
+     "script": "ماما",
+     "rom": "māmā",
+     "tip": ""
+    },
+    {
+     "id": "family.10.d",
+     "en": "Aunt (father's sister)",
+     "script": "عمه",
+     "rom": "amma",
+     "tip": ""
+    },
+    {
+     "id": "family.11.d",
+     "en": "Aunt (mother's sister)",
+     "script": "خاله",
+     "rom": "khāla",
+     "tip": ""
+    },
+    {
+     "id": "family.12.d",
+     "en": "Child / kid",
+     "script": "بچه",
+     "rom": "bacha",
+     "tip": ""
+    },
+    {
+     "id": "family.13.d",
+     "en": "Family",
+     "script": "خانواده",
+     "rom": "khānawāda",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "num",
+   "title": "Numbers",
+   "items": [
+    {
+     "id": "num.0.d",
+     "en": "One",
+     "script": "یک",
+     "rom": "yak",
+     "tip": ""
+    },
+    {
+     "id": "num.1.d",
+     "en": "Two",
+     "script": "دو",
+     "rom": "du",
+     "tip": ""
+    },
+    {
+     "id": "num.2.d",
+     "en": "Three",
+     "script": "سه",
+     "rom": "se",
+     "tip": ""
+    },
+    {
+     "id": "num.3.d",
+     "en": "Four",
+     "script": "چهار",
+     "rom": "chār",
+     "tip": ""
+    },
+    {
+     "id": "num.4.d",
+     "en": "Five",
+     "script": "پنج",
+     "rom": "panj",
+     "tip": ""
+    },
+    {
+     "id": "num.5.d",
+     "en": "Six",
+     "script": "شش",
+     "rom": "shash",
+     "tip": ""
+    },
+    {
+     "id": "num.6.d",
+     "en": "Seven",
+     "script": "هفت",
+     "rom": "haft",
+     "tip": ""
+    },
+    {
+     "id": "num.7.d",
+     "en": "Eight",
+     "script": "هشت",
+     "rom": "hasht",
+     "tip": ""
+    },
+    {
+     "id": "num.8.d",
+     "en": "Nine",
+     "script": "نه",
+     "rom": "nuh",
+     "tip": ""
+    },
+    {
+     "id": "num.9.d",
+     "en": "Ten",
+     "script": "ده",
+     "rom": "dah",
+     "tip": ""
+    },
+    {
+     "id": "num.10.d",
+     "en": "Twenty",
+     "script": "بیست",
+     "rom": "bīst",
+     "tip": ""
+    },
+    {
+     "id": "num.11.d",
+     "en": "Hundred",
+     "script": "صد",
+     "rom": "sad",
+     "tip": ""
+    },
+    {
+     "id": "num.12.d",
+     "en": "How much is it?",
+     "script": "این چند است؟",
+     "rom": "īn chand ast?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & tea",
+   "items": [
+    {
+     "id": "food.0.d",
+     "en": "Water",
+     "script": "آب",
+     "rom": "āw",
+     "tip": "Afghan Dari says āw. Iranian Farsi says āb."
+    },
+    {
+     "id": "food.1.d",
+     "en": "Bread",
+     "script": "نان",
+     "rom": "nān",
+     "tip": "Pashto ḍoḍəy also means \"a meal\"."
+    },
+    {
+     "id": "food.2.d",
+     "en": "Tea",
+     "script": "چای",
+     "rom": "chāy",
+     "tip": ""
+    },
+    {
+     "id": "food.3.d",
+     "en": "Green tea",
+     "script": "چای سبز",
+     "rom": "chāy-e sabz",
+     "tip": ""
+    },
+    {
+     "id": "food.4.d",
+     "en": "Rice",
+     "script": "برنج",
+     "rom": "birinj",
+     "tip": ""
+    },
+    {
+     "id": "food.5.d",
+     "en": "Meat",
+     "script": "گوشت",
+     "rom": "gōsht",
+     "tip": ""
+    },
+    {
+     "id": "food.6.d",
+     "en": "Pomegranate",
+     "script": "انار",
+     "rom": "anār",
+     "tip": "Kandahar is famous for them."
+    },
+    {
+     "id": "food.7.d",
+     "en": "Grapes",
+     "script": "انگور",
+     "rom": "angūr",
+     "tip": ""
+    },
+    {
+     "id": "food.8.d",
+     "en": "Have you eaten?",
+     "script": "نان خوردی؟",
+     "rom": "nān khurdī?",
+     "tip": ""
+    },
+    {
+     "id": "food.9.d",
+     "en": "I'm hungry",
+     "script": "گشنه هستم",
+     "rom": "gushna hastum",
+     "tip": "Pashto: a woman says wəẓhe yəm."
+    },
+    {
+     "id": "food.10.d",
+     "en": "I'm full",
+     "script": "سیر هستم",
+     "rom": "sēr hastum",
+     "tip": "Afghan sēr keeps the ē. Iranian says sir."
+    },
+    {
+     "id": "food.11.d",
+     "en": "It's delicious",
+     "script": "مزه‌دار است",
+     "rom": "maza-dār ast",
+     "tip": ""
+    },
+    {
+     "id": "food.12.d",
+     "en": "Eat! (offering)",
+     "script": "بخور",
+     "rom": "bukhur",
+     "tip": ""
+    },
+    {
+     "id": "food.13.d",
+     "en": "Enough, thank you",
+     "script": "بس است، تشکر",
+     "rom": "bas ast, tashakur",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "title": "Questions",
+   "items": [
+    {
+     "id": "q.0.d",
+     "en": "What?",
+     "script": "چی؟",
+     "rom": "chī?",
+     "tip": ""
+    },
+    {
+     "id": "q.1.d",
+     "en": "Who?",
+     "script": "کی؟",
+     "rom": "kī?",
+     "tip": ""
+    },
+    {
+     "id": "q.2.d",
+     "en": "Where?",
+     "script": "کجا؟",
+     "rom": "kujā?",
+     "tip": ""
+    },
+    {
+     "id": "q.3.d",
+     "en": "When?",
+     "script": "کی؟",
+     "rom": "kay?",
+     "tip": ""
+    },
+    {
+     "id": "q.4.d",
+     "en": "Why?",
+     "script": "چرا؟",
+     "rom": "chirā?",
+     "tip": ""
+    },
+    {
+     "id": "q.5.d",
+     "en": "How?",
+     "script": "چطور؟",
+     "rom": "chetor?",
+     "tip": ""
+    },
+    {
+     "id": "q.6.d",
+     "en": "How much / how many?",
+     "script": "چند؟",
+     "rom": "chand?",
+     "tip": ""
+    },
+    {
+     "id": "q.7.d",
+     "en": "Which?",
+     "script": "کدام؟",
+     "rom": "kudām?",
+     "tip": ""
+    },
+    {
+     "id": "q.8.d",
+     "en": "What is this?",
+     "script": "این چیست؟",
+     "rom": "īn chīst?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "title": "Home & places",
+   "items": [
+    {
+     "id": "place.0.d",
+     "en": "Home / house",
+     "script": "خانه",
+     "rom": "khāna",
+     "tip": ""
+    },
+    {
+     "id": "place.1.d",
+     "en": "Door / gate",
+     "script": "دروازه",
+     "rom": "darwāza",
+     "tip": ""
+    },
+    {
+     "id": "place.2.d",
+     "en": "Market",
+     "script": "بازار",
+     "rom": "bāzār",
+     "tip": ""
+    },
+    {
+     "id": "place.3.d",
+     "en": "Mosque",
+     "script": "مسجد",
+     "rom": "masjid",
+     "tip": ""
+    },
+    {
+     "id": "place.4.d",
+     "en": "City",
+     "script": "شهر",
+     "rom": "shahr",
+     "tip": ""
+    },
+    {
+     "id": "place.5.d",
+     "en": "Village",
+     "script": "قریه",
+     "rom": "qarya",
+     "tip": ""
+    },
+    {
+     "id": "place.6.d",
+     "en": "Road",
+     "script": "سرک",
+     "rom": "sarak",
+     "tip": "Afghan Dari sarak. Iranian Farsi says khiyābān."
+    },
+    {
+     "id": "place.7.d",
+     "en": "School",
+     "script": "مکتب",
+     "rom": "maktab",
+     "tip": "Everyone says maktab. Formal Pashto writes ṣhowundzay."
+    },
+    {
+     "id": "place.8.d",
+     "en": "Where is the bathroom?",
+     "script": "تشناب کجاست؟",
+     "rom": "tashnāb kujāst?",
+     "tip": ""
+    },
+    {
+     "id": "place.9.d",
+     "en": "Let's go home",
+     "script": "خانه بریم",
+     "rom": "khāna burēm",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "verbs",
+   "title": "Everyday verbs",
+   "items": [
+    {
+     "id": "verbs.0.d",
+     "en": "I go",
+     "script": "می‌روم",
+     "rom": "mērawum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.1.d",
+     "en": "I come",
+     "script": "می‌آیم",
+     "rom": "mēāyum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.2.d",
+     "en": "I eat",
+     "script": "می‌خورم",
+     "rom": "mēkhurum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.3.d",
+     "en": "I drink",
+     "script": "می‌نوشم",
+     "rom": "mēnōshum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.4.d",
+     "en": "I want",
+     "script": "می‌خواهم",
+     "rom": "mēkhāhum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.5.d",
+     "en": "I see",
+     "script": "می‌بینم",
+     "rom": "mēbīnum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.6.d",
+     "en": "I know (a person)",
+     "script": "می‌شناسم",
+     "rom": "mēshināsum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.7.d",
+     "en": "I speak",
+     "script": "گپ می‌زنم",
+     "rom": "gap mēzanum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.8.d",
+     "en": "I have",
+     "script": "دارم",
+     "rom": "dārum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.9.d",
+     "en": "I work",
+     "script": "کار می‌کنم",
+     "rom": "kār mēkunum",
+     "tip": ""
+    },
+    {
+     "id": "verbs.10.d",
+     "en": "I sleep",
+     "script": "می‌خوابم",
+     "rom": "mēkhābum",
+     "tip": "Pashto: Kandahar says bīdə; written Pashto has wīdə (ویده)."
+    }
+   ]
+  },
+  {
+   "id": "talk",
+   "title": "Small talk",
+   "items": [
+    {
+     "id": "talk.0.d",
+     "en": "I love you",
+     "script": "دوستت دارم",
+     "rom": "dōstet dārum",
+     "tip": ""
+    },
+    {
+     "id": "talk.1.d",
+     "en": "I'm tired",
+     "script": "مانده هستم",
+     "rom": "mānda hastum",
+     "tip": "Pashto: a woman says staṛe yəm."
+    },
+    {
+     "id": "talk.2.d",
+     "en": "Very good",
+     "script": "بسیار خوب",
+     "rom": "bisyār khub",
+     "tip": ""
+    },
+    {
+     "id": "talk.3.d",
+     "en": "No problem",
+     "script": "مشکل نیست",
+     "rom": "mushkil nēst",
+     "tip": "Afghan nēst keeps the ē. Iranian says nist."
+    },
+    {
+     "id": "talk.4.d",
+     "en": "Of course",
+     "script": "البته",
+     "rom": "albatta",
+     "tip": ""
+    },
+    {
+     "id": "talk.5.d",
+     "en": "Really?",
+     "script": "راست می‌گی؟",
+     "rom": "rāst mēgī?",
+     "tip": "Dari literally: \"are you telling the truth?\""
+    },
+    {
+     "id": "talk.6.d",
+     "en": "God willing",
+     "script": "ان شاء الله",
+     "rom": "inshā'allāh",
+     "tip": ""
+    },
+    {
+     "id": "talk.7.d",
+     "en": "Congratulations",
+     "script": "مبارک باشه",
+     "rom": "mubārak bāsha",
+     "tip": ""
+    },
+    {
+     "id": "talk.8.d",
+     "en": "Happy Eid",
+     "script": "عیدتان مبارک",
+     "rom": "īdetān mubārak",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "Time",
+   "items": [
+    {
+     "id": "time.0.d",
+     "en": "Today",
+     "script": "امروز",
+     "rom": "imrōz",
+     "tip": ""
+    },
+    {
+     "id": "time.1.d",
+     "en": "Tomorrow",
+     "script": "فردا",
+     "rom": "fardā",
+     "tip": ""
+    },
+    {
+     "id": "time.2.d",
+     "en": "Yesterday",
+     "script": "دیروز",
+     "rom": "dīrōz",
+     "tip": ""
+    },
+    {
+     "id": "time.3.d",
+     "en": "Now",
+     "script": "حالا",
+     "rom": "hālā",
+     "tip": ""
+    },
+    {
+     "id": "time.4.d",
+     "en": "Morning",
+     "script": "صبح",
+     "rom": "sub",
+     "tip": ""
+    },
+    {
+     "id": "time.5.d",
+     "en": "Night",
+     "script": "شب",
+     "rom": "shaw",
+     "tip": ""
+    },
+    {
+     "id": "time.6.d",
+     "en": "Day",
+     "script": "روز",
+     "rom": "rōz",
+     "tip": ""
+    },
+    {
+     "id": "time.7.d",
+     "en": "Week",
+     "script": "هفته",
+     "rom": "hafta",
+     "tip": ""
+    },
+    {
+     "id": "time.8.d",
+     "en": "Good morning",
+     "script": "صبح بخیر",
+     "rom": "sub bakhayr",
+     "tip": ""
+    },
+    {
+     "id": "time.9.d",
+     "en": "Good night",
+     "script": "شب بخیر",
+     "rom": "shaw bakhayr",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "num2",
+   "title": "Bigger numbers",
+   "items": [
+    {
+     "id": "num2.0.d",
+     "en": "Eleven",
+     "script": "یازده",
+     "rom": "yāzdah",
+     "tip": ""
+    },
+    {
+     "id": "num2.1.d",
+     "en": "Twelve",
+     "script": "دوازده",
+     "rom": "dawāzdah",
+     "tip": ""
+    },
+    {
+     "id": "num2.2.d",
+     "en": "Fifteen",
+     "script": "پانزده",
+     "rom": "pānzdah",
+     "tip": ""
+    },
+    {
+     "id": "num2.3.d",
+     "en": "Twenty-five",
+     "script": "بیست و پنج",
+     "rom": "bīst-u-panj",
+     "tip": ""
+    },
+    {
+     "id": "num2.4.d",
+     "en": "Thirty",
+     "script": "سی",
+     "rom": "sī",
+     "tip": ""
+    },
+    {
+     "id": "num2.5.d",
+     "en": "Forty",
+     "script": "چهل",
+     "rom": "chil",
+     "tip": ""
+    },
+    {
+     "id": "num2.6.d",
+     "en": "Fifty",
+     "script": "پنجاه",
+     "rom": "panjā",
+     "tip": ""
+    },
+    {
+     "id": "num2.7.d",
+     "en": "Sixty",
+     "script": "شصت",
+     "rom": "shast",
+     "tip": ""
+    },
+    {
+     "id": "num2.8.d",
+     "en": "Seventy",
+     "script": "هفتاد",
+     "rom": "haftād",
+     "tip": ""
+    },
+    {
+     "id": "num2.9.d",
+     "en": "Eighty",
+     "script": "هشتاد",
+     "rom": "hashtād",
+     "tip": ""
+    },
+    {
+     "id": "num2.10.d",
+     "en": "Ninety",
+     "script": "نود",
+     "rom": "nawad",
+     "tip": ""
+    },
+    {
+     "id": "num2.11.d",
+     "en": "Thousand",
+     "script": "هزار",
+     "rom": "hazār",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "days",
+   "title": "Days & dates",
+   "items": [
+    {
+     "id": "days.0.d",
+     "en": "Saturday",
+     "script": "شنبه",
+     "rom": "shamba",
+     "tip": ""
+    },
+    {
+     "id": "days.1.d",
+     "en": "Sunday",
+     "script": "یکشنبه",
+     "rom": "yakshamba",
+     "tip": ""
+    },
+    {
+     "id": "days.2.d",
+     "en": "Monday",
+     "script": "دوشنبه",
+     "rom": "dushamba",
+     "tip": ""
+    },
+    {
+     "id": "days.3.d",
+     "en": "Tuesday",
+     "script": "سه‌شنبه",
+     "rom": "sēshamba",
+     "tip": ""
+    },
+    {
+     "id": "days.4.d",
+     "en": "Wednesday",
+     "script": "چهارشنبه",
+     "rom": "chārshamba",
+     "tip": ""
+    },
+    {
+     "id": "days.5.d",
+     "en": "Thursday",
+     "script": "پنجشنبه",
+     "rom": "panjshamba",
+     "tip": ""
+    },
+    {
+     "id": "days.6.d",
+     "en": "Friday",
+     "script": "جمعه",
+     "rom": "juma",
+     "tip": ""
+    },
+    {
+     "id": "days.7.d",
+     "en": "Month",
+     "script": "ماه",
+     "rom": "māh",
+     "tip": ""
+    },
+    {
+     "id": "days.8.d",
+     "en": "Year",
+     "script": "سال",
+     "rom": "sāl",
+     "tip": ""
+    },
+    {
+     "id": "days.9.d",
+     "en": "What day is it today?",
+     "script": "امروز چی روز است؟",
+     "rom": "imrōz chī rōz ast?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "title": "Colours",
+   "items": [
+    {
+     "id": "colour.0.d",
+     "en": "Red",
+     "script": "سرخ",
+     "rom": "surkh",
+     "tip": ""
+    },
+    {
+     "id": "colour.1.d",
+     "en": "Green",
+     "script": "سبز",
+     "rom": "sabz",
+     "tip": "Pashto shin also means blue."
+    },
+    {
+     "id": "colour.2.d",
+     "en": "Blue",
+     "script": "آبی",
+     "rom": "ābī",
+     "tip": ""
+    },
+    {
+     "id": "colour.3.d",
+     "en": "Black",
+     "script": "سیاه",
+     "rom": "siyā",
+     "tip": ""
+    },
+    {
+     "id": "colour.4.d",
+     "en": "White",
+     "script": "سفید",
+     "rom": "safēd",
+     "tip": "Afghan safēd keeps the ē. Iranian says sefid."
+    },
+    {
+     "id": "colour.5.d",
+     "en": "Yellow",
+     "script": "زرد",
+     "rom": "zard",
+     "tip": ""
+    },
+    {
+     "id": "colour.6.d",
+     "en": "Brown",
+     "script": "نسواری",
+     "rom": "naswārī",
+     "tip": ""
+    },
+    {
+     "id": "colour.7.d",
+     "en": "What colour is it?",
+     "script": "چی رنگ است؟",
+     "rom": "chī rang ast?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "Body & health",
+   "items": [
+    {
+     "id": "body.0.d",
+     "en": "Head",
+     "script": "سر",
+     "rom": "sar",
+     "tip": ""
+    },
+    {
+     "id": "body.1.d",
+     "en": "Eye",
+     "script": "چشم",
+     "rom": "chashm",
+     "tip": ""
+    },
+    {
+     "id": "body.2.d",
+     "en": "Ear",
+     "script": "گوش",
+     "rom": "gōsh",
+     "tip": ""
+    },
+    {
+     "id": "body.3.d",
+     "en": "Mouth",
+     "script": "دهن",
+     "rom": "dahan",
+     "tip": ""
+    },
+    {
+     "id": "body.4.d",
+     "en": "Hand",
+     "script": "دست",
+     "rom": "dast",
+     "tip": ""
+    },
+    {
+     "id": "body.5.d",
+     "en": "Foot / leg",
+     "script": "پای",
+     "rom": "pāy",
+     "tip": ""
+    },
+    {
+     "id": "body.6.d",
+     "en": "Heart",
+     "script": "دل",
+     "rom": "dil",
+     "tip": ""
+    },
+    {
+     "id": "body.7.d",
+     "en": "Stomach",
+     "script": "شکم",
+     "rom": "shikam",
+     "tip": ""
+    },
+    {
+     "id": "body.8.d",
+     "en": "Tooth",
+     "script": "دندان",
+     "rom": "dandān",
+     "tip": ""
+    },
+    {
+     "id": "body.9.d",
+     "en": "I'm sick",
+     "script": "مریض هستم",
+     "rom": "marīz hastum",
+     "tip": "Pashto: a woman says nāroghe yəm."
+    },
+    {
+     "id": "body.10.d",
+     "en": "My head hurts",
+     "script": "سرم درد می‌کنه",
+     "rom": "sarum dard mēkuna",
+     "tip": ""
+    },
+    {
+     "id": "body.11.d",
+     "en": "Doctor",
+     "script": "داکتر",
+     "rom": "dāktar",
+     "tip": "Afghan dāktar. Iranian says doktor."
+    },
+    {
+     "id": "body.12.d",
+     "en": "Hospital",
+     "script": "شفاخانه",
+     "rom": "shifākhāna",
+     "tip": "Spoken in both. Formal Pashto writes roghtun; Iranian says bimārestān."
+    },
+    {
+     "id": "body.13.d",
+     "en": "Medicine",
+     "script": "دوا",
+     "rom": "dawā",
+     "tip": "Formal Pashto writes darmal."
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "Weather & seasons",
+   "items": [
+    {
+     "id": "weather.0.d",
+     "en": "Weather",
+     "script": "هوا",
+     "rom": "hawā",
+     "tip": ""
+    },
+    {
+     "id": "weather.1.d",
+     "en": "Hot",
+     "script": "گرم",
+     "rom": "garm",
+     "tip": ""
+    },
+    {
+     "id": "weather.2.d",
+     "en": "Cold",
+     "script": "خنک",
+     "rom": "khunuk",
+     "tip": "Afghan khunuk means cold. In Iran it means cool."
+    },
+    {
+     "id": "weather.3.d",
+     "en": "Rain",
+     "script": "باران",
+     "rom": "bārān",
+     "tip": ""
+    },
+    {
+     "id": "weather.4.d",
+     "en": "Snow",
+     "script": "برف",
+     "rom": "barf",
+     "tip": ""
+    },
+    {
+     "id": "weather.5.d",
+     "en": "Sun",
+     "script": "آفتاب",
+     "rom": "āftāw",
+     "tip": ""
+    },
+    {
+     "id": "weather.6.d",
+     "en": "Wind",
+     "script": "باد",
+     "rom": "bād",
+     "tip": ""
+    },
+    {
+     "id": "weather.7.d",
+     "en": "It's cold today",
+     "script": "امروز خنک است",
+     "rom": "imrōz khunuk ast",
+     "tip": ""
+    },
+    {
+     "id": "weather.8.d",
+     "en": "It's raining",
+     "script": "باران می‌باره",
+     "rom": "bārān mēbāra",
+     "tip": ""
+    },
+    {
+     "id": "weather.9.d",
+     "en": "Spring",
+     "script": "بهار",
+     "rom": "bahār",
+     "tip": ""
+    },
+    {
+     "id": "weather.10.d",
+     "en": "Summer",
+     "script": "تابستان",
+     "rom": "tābistān",
+     "tip": ""
+    },
+    {
+     "id": "weather.11.d",
+     "en": "Autumn",
+     "script": "خزان",
+     "rom": "khazān",
+     "tip": "Afghan khazān. Iranian says pāyiz."
+    },
+    {
+     "id": "weather.12.d",
+     "en": "Winter",
+     "script": "زمستان",
+     "rom": "zimistān",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "title": "Directions & travel",
+   "items": [
+    {
+     "id": "travel.0.d",
+     "en": "Right",
+     "script": "راست",
+     "rom": "rāst",
+     "tip": ""
+    },
+    {
+     "id": "travel.1.d",
+     "en": "Left",
+     "script": "چپ",
+     "rom": "chap",
+     "tip": ""
+    },
+    {
+     "id": "travel.2.d",
+     "en": "Straight ahead",
+     "script": "مستقیم",
+     "rom": "mustaqīm",
+     "tip": ""
+    },
+    {
+     "id": "travel.3.d",
+     "en": "Here",
+     "script": "اینجا",
+     "rom": "īnjā",
+     "tip": ""
+    },
+    {
+     "id": "travel.4.d",
+     "en": "There",
+     "script": "آنجا",
+     "rom": "ānjā",
+     "tip": ""
+    },
+    {
+     "id": "travel.5.d",
+     "en": "Near",
+     "script": "نزدیک",
+     "rom": "nazdīk",
+     "tip": ""
+    },
+    {
+     "id": "travel.6.d",
+     "en": "Far",
+     "script": "دور",
+     "rom": "dūr",
+     "tip": ""
+    },
+    {
+     "id": "travel.7.d",
+     "en": "Go right",
+     "script": "دست راست برو",
+     "rom": "dast-e rāst burō",
+     "tip": ""
+    },
+    {
+     "id": "travel.8.d",
+     "en": "Car",
+     "script": "موتر",
+     "rom": "motar",
+     "tip": ""
+    },
+    {
+     "id": "travel.9.d",
+     "en": "Plane",
+     "script": "طیاره",
+     "rom": "tayyāra",
+     "tip": "Formal Pashto writes alwətka."
+    },
+    {
+     "id": "travel.10.d",
+     "en": "Ticket",
+     "script": "تکت",
+     "rom": "tikat",
+     "tip": ""
+    },
+    {
+     "id": "travel.11.d",
+     "en": "I'm going to Kabul",
+     "script": "به کابل می‌روم",
+     "rom": "ba kābul mērawum",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "title": "Shopping",
+   "items": [
+    {
+     "id": "shop.0.d",
+     "en": "Money",
+     "script": "پول",
+     "rom": "pūl",
+     "tip": ""
+    },
+    {
+     "id": "shop.1.d",
+     "en": "Price",
+     "script": "قیمت",
+     "rom": "qīmat",
+     "tip": ""
+    },
+    {
+     "id": "shop.2.d",
+     "en": "Expensive",
+     "script": "گران",
+     "rom": "grān",
+     "tip": ""
+    },
+    {
+     "id": "shop.3.d",
+     "en": "Cheap",
+     "script": "ارزان",
+     "rom": "arzān",
+     "tip": ""
+    },
+    {
+     "id": "shop.4.d",
+     "en": "Too expensive!",
+     "script": "بسیار گران است!",
+     "rom": "bisyār grān ast!",
+     "tip": ""
+    },
+    {
+     "id": "shop.5.d",
+     "en": "Bring the price down a little",
+     "script": "یک کم کم کن",
+     "rom": "yak kam kam kun",
+     "tip": ""
+    },
+    {
+     "id": "shop.6.d",
+     "en": "Do you have …?",
+     "script": "… داری؟",
+     "rom": "… dārī?",
+     "tip": ""
+    },
+    {
+     "id": "shop.7.d",
+     "en": "I'll take it",
+     "script": "می‌گیرمش",
+     "rom": "mēgīrumesh",
+     "tip": ""
+    },
+    {
+     "id": "shop.8.d",
+     "en": "Clothes",
+     "script": "کالا",
+     "rom": "kālā",
+     "tip": ""
+    },
+    {
+     "id": "shop.9.d",
+     "en": "Shoes",
+     "script": "بوت",
+     "rom": "būt",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Work & study",
+   "items": [
+    {
+     "id": "work.0.d",
+     "en": "Work",
+     "script": "کار",
+     "rom": "kār",
+     "tip": ""
+    },
+    {
+     "id": "work.1.d",
+     "en": "Teacher",
+     "script": "معلم",
+     "rom": "mu'allim",
+     "tip": "Formal Pashto writes ṣhowunkay."
+    },
+    {
+     "id": "work.2.d",
+     "en": "Student",
+     "script": "شاگرد",
+     "rom": "shāgird",
+     "tip": "Formal Pashto writes zdakawunkay."
+    },
+    {
+     "id": "work.3.d",
+     "en": "University",
+     "script": "پوهنتون",
+     "rom": "pohantūn",
+     "tip": ""
+    },
+    {
+     "id": "work.4.d",
+     "en": "Book",
+     "script": "کتاب",
+     "rom": "kitāb",
+     "tip": ""
+    },
+    {
+     "id": "work.5.d",
+     "en": "Pen",
+     "script": "قلم",
+     "rom": "qalam",
+     "tip": ""
+    },
+    {
+     "id": "work.6.d",
+     "en": "Office",
+     "script": "دفتر",
+     "rom": "daftar",
+     "tip": ""
+    },
+    {
+     "id": "work.7.d",
+     "en": "What do you do?",
+     "script": "چی کار می‌کنی؟",
+     "rom": "chī kār mēkunī?",
+     "tip": ""
+    },
+    {
+     "id": "work.8.d",
+     "en": "I'm a university student",
+     "script": "من محصل هستم",
+     "rom": "man muhassil hastum",
+     "tip": ""
+    },
+    {
+     "id": "work.9.d",
+     "en": "I work in an office",
+     "script": "در دفتر کار می‌کنم",
+     "rom": "dar daftar kār mēkunum",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "occasion",
+   "title": "Occasions & faith",
+   "items": [
+    {
+     "id": "occasion.0.d",
+     "en": "Wedding",
+     "script": "عروسی",
+     "rom": "arūsī",
+     "tip": ""
+    },
+    {
+     "id": "occasion.1.d",
+     "en": "Engagement",
+     "script": "نامزدی",
+     "rom": "nāmzadī",
+     "tip": ""
+    },
+    {
+     "id": "occasion.2.d",
+     "en": "Guest",
+     "script": "مهمان",
+     "rom": "mehmān",
+     "tip": ""
+    },
+    {
+     "id": "occasion.3.d",
+     "en": "Prayer",
+     "script": "نماز",
+     "rom": "namāz",
+     "tip": ""
+    },
+    {
+     "id": "occasion.4.d",
+     "en": "Fasting",
+     "script": "روزه",
+     "rom": "rōza",
+     "tip": ""
+    },
+    {
+     "id": "occasion.5.d",
+     "en": "May God forgive him/her (condolence)",
+     "script": "خدا بیامرزد",
+     "rom": "khudā biyāmurzad",
+     "tip": "Said on hearing of a death."
+    },
+    {
+     "id": "occasion.6.d",
+     "en": "Happy New Year (Nawrōz)",
+     "script": "نوروزتان مبارک",
+     "rom": "nawrōzetān mubārak",
+     "tip": "Afghan New Year is 21 March."
+    },
+    {
+     "id": "occasion.7.d",
+     "en": "Wedding congratulations",
+     "script": "عروسی تان مبارک",
+     "rom": "arūsī-tān mubārak",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "title": "Feelings",
+   "items": [
+    {
+     "id": "feel.0.d",
+     "en": "I'm happy",
+     "script": "خوش هستم",
+     "rom": "khush hastum",
+     "tip": ""
+    },
+    {
+     "id": "feel.1.d",
+     "en": "I'm sad",
+     "script": "خفه هستم",
+     "rom": "khafa hastum",
+     "tip": ""
+    },
+    {
+     "id": "feel.2.d",
+     "en": "I'm angry",
+     "script": "قهر هستم",
+     "rom": "qahr hastum",
+     "tip": ""
+    },
+    {
+     "id": "feel.3.d",
+     "en": "I'm scared",
+     "script": "می‌ترسم",
+     "rom": "mētarsum",
+     "tip": ""
+    },
+    {
+     "id": "feel.4.d",
+     "en": "I'm worried",
+     "script": "پریشان هستم",
+     "rom": "parēshān hastum",
+     "tip": ""
+    },
+    {
+     "id": "feel.5.d",
+     "en": "Don't worry",
+     "script": "غم نخور",
+     "rom": "gham nakhur",
+     "tip": "Dari literally: \"don't eat sorrow\"."
+    },
+    {
+     "id": "feel.6.d",
+     "en": "I'm bored",
+     "script": "دلم تنگ است",
+     "rom": "dilum tang ast",
+     "tip": "Both literally: \"my heart is tight\". Dari also uses it for \"I miss you\": dilum barēt tang shuda."
+    }
+   ]
+  }
+ ],
+ "e": [
+  {
+   "id": "greet",
+   "title": "Greetings",
+   "items": [
+    {
+     "id": "greet.0.e",
+     "en": "Hello (peace be upon you)",
+     "script": "السلام عليكم",
+     "rom": "as-salāmu ʿalaykum",
+     "tip": "Reply: wa ʿalaykum as-salām."
+    },
+    {
+     "id": "greet.1.e",
+     "en": "How are you?",
+     "script": "شحالك؟",
+     "rom": "sh-ḥālak?",
+     "tip": "To a woman: sh-ḥālich? The -ich ending for women is very Emirati."
+    },
+    {
+     "id": "greet.2.e",
+     "en": "I'm fine",
+     "script": "بخير، الحمد لله",
+     "rom": "bkhēr, il-ḥamdu lillāh",
+     "tip": ""
+    },
+    {
+     "id": "greet.3.e",
+     "en": "May you not be tired",
+     "script": "يعطيك العافية",
+     "rom": "yaʿṭīk il-ʿāfya",
+     "tip": "Said to someone working or just arrived: \"may God give you health\"."
+    },
+    {
+     "id": "greet.4.e",
+     "en": "…and may you not be poor (the reply)",
+     "script": "الله يعافيك",
+     "rom": "allah yʿāfīk",
+     "tip": ""
+    },
+    {
+     "id": "greet.5.e",
+     "en": "Thank you",
+     "script": "مشكور",
+     "rom": "mashkūr",
+     "tip": "To a woman: mashkūra. Shukran also works."
+    },
+    {
+     "id": "greet.6.e",
+     "en": "Thank you very much",
+     "script": "مشكور وايد",
+     "rom": "mashkūr wāyed",
+     "tip": "wāyed (very, a lot) is one of the most Emirati words there is."
+    },
+    {
+     "id": "greet.7.e",
+     "en": "Please",
+     "script": "لو سمحت",
+     "rom": "law samaḥt",
+     "tip": ""
+    },
+    {
+     "id": "greet.8.e",
+     "en": "Yes",
+     "script": "هيه",
+     "rom": "hēh",
+     "tip": "Emirati yes. Also ēh."
+    },
+    {
+     "id": "greet.9.e",
+     "en": "No",
+     "script": "لا",
+     "rom": "lā",
+     "tip": ""
+    },
+    {
+     "id": "greet.10.e",
+     "en": "Welcome",
+     "script": "حياك الله",
+     "rom": "ḥayyāk allah",
+     "tip": "The warm Emirati welcome: \"God greet you\"."
+    },
+    {
+     "id": "greet.11.e",
+     "en": "Excuse me / sorry",
+     "script": "السموحة",
+     "rom": "is-samūḥa",
+     "tip": "Emirati for \"excuse me / sorry\"."
+    },
+    {
+     "id": "greet.12.e",
+     "en": "Goodbye",
+     "script": "مع السلامة",
+     "rom": "maʿa as-salāma",
+     "tip": "Reply: allah ysallmak."
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "title": "About me",
+   "items": [
+    {
+     "id": "me.0.e",
+     "en": "What is your name?",
+     "script": "شو اسمك؟",
+     "rom": "shu ismak?",
+     "tip": "To a woman: shu ismich?"
+    },
+    {
+     "id": "me.1.e",
+     "en": "My name is Ahmad",
+     "script": "اسمي أحمد",
+     "rom": "ismī aḥmad",
+     "tip": ""
+    },
+    {
+     "id": "me.2.e",
+     "en": "Where are you from?",
+     "script": "من وين انت؟",
+     "rom": "min wēn inta?",
+     "tip": ""
+    },
+    {
+     "id": "me.3.e",
+     "en": "I am from Kandahar",
+     "script": "أنا من قندهار",
+     "rom": "ana min qandahār",
+     "tip": ""
+    },
+    {
+     "id": "me.4.e",
+     "en": "I am Afghan",
+     "script": "أنا أفغاني",
+     "rom": "ana afghānī",
+     "tip": "A woman says afghāniyya."
+    },
+    {
+     "id": "me.5.e",
+     "en": "I live in …",
+     "script": "أسكن في …",
+     "rom": "askin fi …",
+     "tip": ""
+    },
+    {
+     "id": "me.6.e",
+     "en": "I speak a little Pashto / Dari",
+     "script": "أتكلم بشتو أو دري شوي",
+     "rom": "atkallam pashtū aw darī shway",
+     "tip": "shway = a little. You will hear it all day."
+    },
+    {
+     "id": "me.7.e",
+     "en": "I don't understand",
+     "script": "ما فهمت",
+     "rom": "mā fahamt",
+     "tip": ""
+    },
+    {
+     "id": "me.8.e",
+     "en": "Say it again, please",
+     "script": "عيدها مرة ثانية لو سمحت",
+     "rom": "ʿīdhā marra thānya law samaḥt",
+     "tip": ""
+    },
+    {
+     "id": "me.9.e",
+     "en": "Slowly, slowly",
+     "script": "شوي شوي",
+     "rom": "shway shway",
+     "tip": ""
+    },
+    {
+     "id": "me.10.e",
+     "en": "What does this mean?",
+     "script": "شو معنى هذا؟",
+     "rom": "shu maʿnā hādha?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "Family",
+   "items": [
+    {
+     "id": "family.0.e",
+     "en": "Mother",
+     "script": "أم",
+     "rom": "umm",
+     "tip": "My mother: ummī."
+    },
+    {
+     "id": "family.1.e",
+     "en": "Father",
+     "script": "أب",
+     "rom": "ab",
+     "tip": "Many Emiratis say abūy for \"my dad\"."
+    },
+    {
+     "id": "family.2.e",
+     "en": "Brother",
+     "script": "أخ",
+     "rom": "akh",
+     "tip": ""
+    },
+    {
+     "id": "family.3.e",
+     "en": "Sister",
+     "script": "أخت",
+     "rom": "ukht",
+     "tip": ""
+    },
+    {
+     "id": "family.4.e",
+     "en": "Grandfather",
+     "script": "جد",
+     "rom": "yadd",
+     "tip": "Emirati turns j into y: jadd becomes yadd."
+    },
+    {
+     "id": "family.5.e",
+     "en": "Grandmother",
+     "script": "جدة",
+     "rom": "yadda",
+     "tip": ""
+    },
+    {
+     "id": "family.6.e",
+     "en": "Son",
+     "script": "ولد",
+     "rom": "walad",
+     "tip": ""
+    },
+    {
+     "id": "family.7.e",
+     "en": "Daughter",
+     "script": "بنت",
+     "rom": "bint",
+     "tip": ""
+    },
+    {
+     "id": "family.8.e",
+     "en": "Uncle (father's brother)",
+     "script": "عم",
+     "rom": "ʿamm",
+     "tip": ""
+    },
+    {
+     "id": "family.9.e",
+     "en": "Uncle (mother's brother)",
+     "script": "خال",
+     "rom": "khāl",
+     "tip": ""
+    },
+    {
+     "id": "family.10.e",
+     "en": "Aunt (father's sister)",
+     "script": "عمة",
+     "rom": "ʿamma",
+     "tip": ""
+    },
+    {
+     "id": "family.11.e",
+     "en": "Aunt (mother's sister)",
+     "script": "خالة",
+     "rom": "khāla",
+     "tip": ""
+    },
+    {
+     "id": "family.12.e",
+     "en": "Child / kid",
+     "script": "ياهل",
+     "rom": "yāhil",
+     "tip": "Emirati for a small child. Plural: yihhāl."
+    },
+    {
+     "id": "family.13.e",
+     "en": "Family",
+     "script": "أهل",
+     "rom": "ahl",
+     "tip": "My family: ahlī."
+    }
+   ]
+  },
+  {
+   "id": "num",
+   "title": "Numbers",
+   "items": [
+    {
+     "id": "num.0.e",
+     "en": "One",
+     "script": "واحد",
+     "rom": "wāḥid",
+     "tip": ""
+    },
+    {
+     "id": "num.1.e",
+     "en": "Two",
+     "script": "اثنين",
+     "rom": "ithnēn",
+     "tip": ""
+    },
+    {
+     "id": "num.2.e",
+     "en": "Three",
+     "script": "ثلاثة",
+     "rom": "thalātha",
+     "tip": ""
+    },
+    {
+     "id": "num.3.e",
+     "en": "Four",
+     "script": "أربعة",
+     "rom": "arbaʿa",
+     "tip": ""
+    },
+    {
+     "id": "num.4.e",
+     "en": "Five",
+     "script": "خمسة",
+     "rom": "khamsa",
+     "tip": ""
+    },
+    {
+     "id": "num.5.e",
+     "en": "Six",
+     "script": "ستة",
+     "rom": "sitta",
+     "tip": ""
+    },
+    {
+     "id": "num.6.e",
+     "en": "Seven",
+     "script": "سبعة",
+     "rom": "sabʿa",
+     "tip": ""
+    },
+    {
+     "id": "num.7.e",
+     "en": "Eight",
+     "script": "ثمانية",
+     "rom": "thamānya",
+     "tip": ""
+    },
+    {
+     "id": "num.8.e",
+     "en": "Nine",
+     "script": "تسعة",
+     "rom": "tisʿa",
+     "tip": ""
+    },
+    {
+     "id": "num.9.e",
+     "en": "Ten",
+     "script": "عشرة",
+     "rom": "ʿashara",
+     "tip": ""
+    },
+    {
+     "id": "num.10.e",
+     "en": "Twenty",
+     "script": "عشرين",
+     "rom": "ʿishrīn",
+     "tip": ""
+    },
+    {
+     "id": "num.11.e",
+     "en": "Hundred",
+     "script": "مية",
+     "rom": "mīya",
+     "tip": ""
+    },
+    {
+     "id": "num.12.e",
+     "en": "How much is it?",
+     "script": "بكم هذا؟",
+     "rom": "b-cham hādha?",
+     "tip": "Emirati says cham for kam (how much): k often becomes ch."
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & tea",
+   "items": [
+    {
+     "id": "food.0.e",
+     "en": "Water",
+     "script": "ماي",
+     "rom": "māy",
+     "tip": "Gulf Arabic says māy; textbook Arabic says māʾ."
+    },
+    {
+     "id": "food.1.e",
+     "en": "Bread",
+     "script": "خبز",
+     "rom": "khubz",
+     "tip": "The thin Emirati bread is called rgāg."
+    },
+    {
+     "id": "food.2.e",
+     "en": "Tea",
+     "script": "شاي",
+     "rom": "chāy",
+     "tip": "Emiratis say chāy, just like Pashto and Dari."
+    },
+    {
+     "id": "food.3.e",
+     "en": "Green tea",
+     "script": "شاي أخضر",
+     "rom": "chāy akhḍar",
+     "tip": ""
+    },
+    {
+     "id": "food.4.e",
+     "en": "Rice",
+     "script": "عيش",
+     "rom": "ʿēsh",
+     "tip": "In the Gulf, ʿēsh means rice."
+    },
+    {
+     "id": "food.5.e",
+     "en": "Meat",
+     "script": "لحم",
+     "rom": "laḥam",
+     "tip": ""
+    },
+    {
+     "id": "food.6.e",
+     "en": "Pomegranate",
+     "script": "رمان",
+     "rom": "rummān",
+     "tip": ""
+    },
+    {
+     "id": "food.7.e",
+     "en": "Grapes",
+     "script": "عنب",
+     "rom": "ʿinab",
+     "tip": ""
+    },
+    {
+     "id": "food.8.e",
+     "en": "Have you eaten?",
+     "script": "تغديت؟",
+     "rom": "tghaddēt?",
+     "tip": "Literally \"have you had lunch?\""
+    },
+    {
+     "id": "food.9.e",
+     "en": "I'm hungry",
+     "script": "يوعان",
+     "rom": "yōʿān",
+     "tip": "From jōʿān: Emirati j becomes y."
+    },
+    {
+     "id": "food.10.e",
+     "en": "I'm full",
+     "script": "شبعان",
+     "rom": "shabʿān",
+     "tip": ""
+    },
+    {
+     "id": "food.11.e",
+     "en": "It's delicious",
+     "script": "لذيذ",
+     "rom": "ladhīdh",
+     "tip": ""
+    },
+    {
+     "id": "food.12.e",
+     "en": "Eat! (offering)",
+     "script": "تفضل",
+     "rom": "tfaḍḍal",
+     "tip": "\"Please, help yourself.\" To a woman: tfaḍḍali."
+    },
+    {
+     "id": "food.13.e",
+     "en": "Enough, thank you",
+     "script": "بس، مشكور",
+     "rom": "bas, mashkūr",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "title": "Questions",
+   "items": [
+    {
+     "id": "q.0.e",
+     "en": "What?",
+     "script": "شو؟",
+     "rom": "shu?",
+     "tip": ""
+    },
+    {
+     "id": "q.1.e",
+     "en": "Who?",
+     "script": "منو؟",
+     "rom": "minu?",
+     "tip": ""
+    },
+    {
+     "id": "q.2.e",
+     "en": "Where?",
+     "script": "وين؟",
+     "rom": "wēn?",
+     "tip": ""
+    },
+    {
+     "id": "q.3.e",
+     "en": "When?",
+     "script": "متى؟",
+     "rom": "mita?",
+     "tip": ""
+    },
+    {
+     "id": "q.4.e",
+     "en": "Why?",
+     "script": "ليش؟",
+     "rom": "lēsh?",
+     "tip": ""
+    },
+    {
+     "id": "q.5.e",
+     "en": "How?",
+     "script": "كيف؟",
+     "rom": "kēf?",
+     "tip": ""
+    },
+    {
+     "id": "q.6.e",
+     "en": "How much / how many?",
+     "script": "كم؟",
+     "rom": "cham?",
+     "tip": "Emirati k → ch: kam becomes cham."
+    },
+    {
+     "id": "q.7.e",
+     "en": "Which?",
+     "script": "أي واحد؟",
+     "rom": "ay wāḥid?",
+     "tip": ""
+    },
+    {
+     "id": "q.8.e",
+     "en": "What is this?",
+     "script": "شو هذا؟",
+     "rom": "shu hādha?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "title": "Home & places",
+   "items": [
+    {
+     "id": "place.0.e",
+     "en": "Home / house",
+     "script": "بيت",
+     "rom": "bēt",
+     "tip": ""
+    },
+    {
+     "id": "place.1.e",
+     "en": "Door / gate",
+     "script": "باب",
+     "rom": "bāb",
+     "tip": ""
+    },
+    {
+     "id": "place.2.e",
+     "en": "Market",
+     "script": "سوق",
+     "rom": "sūg",
+     "tip": "Emirati q becomes g: sūq → sūg."
+    },
+    {
+     "id": "place.3.e",
+     "en": "Mosque",
+     "script": "مسجد",
+     "rom": "masyid",
+     "tip": "And j becomes y: masjid → masyid."
+    },
+    {
+     "id": "place.4.e",
+     "en": "City",
+     "script": "مدينة",
+     "rom": "madīna",
+     "tip": ""
+    },
+    {
+     "id": "place.5.e",
+     "en": "Village",
+     "script": "قرية",
+     "rom": "qarya",
+     "tip": "Old Emirati neighbourhoods are called freej (فريج)."
+    },
+    {
+     "id": "place.6.e",
+     "en": "Road",
+     "script": "شارع",
+     "rom": "shāriʿ",
+     "tip": ""
+    },
+    {
+     "id": "place.7.e",
+     "en": "School",
+     "script": "مدرسة",
+     "rom": "madrasa",
+     "tip": ""
+    },
+    {
+     "id": "place.8.e",
+     "en": "Where is the bathroom?",
+     "script": "وين الحمام؟",
+     "rom": "wēn il-ḥammām?",
+     "tip": ""
+    },
+    {
+     "id": "place.9.e",
+     "en": "Let's go home",
+     "script": "يلا نروح البيت",
+     "rom": "yalla nrūḥ il-bēt",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "verbs",
+   "title": "Everyday verbs",
+   "items": [
+    {
+     "id": "verbs.0.e",
+     "en": "I go",
+     "script": "أروح",
+     "rom": "arūḥ",
+     "tip": ""
+    },
+    {
+     "id": "verbs.1.e",
+     "en": "I come",
+     "script": "أيي",
+     "rom": "ayī",
+     "tip": "Emirati for ajī (I come): j → y again."
+    },
+    {
+     "id": "verbs.2.e",
+     "en": "I eat",
+     "script": "آكل",
+     "rom": "ākil",
+     "tip": ""
+    },
+    {
+     "id": "verbs.3.e",
+     "en": "I drink",
+     "script": "أشرب",
+     "rom": "ashrab",
+     "tip": ""
+    },
+    {
+     "id": "verbs.4.e",
+     "en": "I want",
+     "script": "أبا",
+     "rom": "abā",
+     "tip": "Emirati \"I want\". Other Gulf dialects say abghī."
+    },
+    {
+     "id": "verbs.5.e",
+     "en": "I see",
+     "script": "أشوف",
+     "rom": "ashūf",
+     "tip": ""
+    },
+    {
+     "id": "verbs.6.e",
+     "en": "I know (a person)",
+     "script": "أعرف",
+     "rom": "aʿarf",
+     "tip": ""
+    },
+    {
+     "id": "verbs.7.e",
+     "en": "I speak",
+     "script": "أتكلم",
+     "rom": "atkallam",
+     "tip": ""
+    },
+    {
+     "id": "verbs.8.e",
+     "en": "I have",
+     "script": "عندي",
+     "rom": "ʿindī",
+     "tip": "Literally \"with me\": Arabic has no verb \"to have\"."
+    },
+    {
+     "id": "verbs.9.e",
+     "en": "I work",
+     "script": "أشتغل",
+     "rom": "ashtaghil",
+     "tip": ""
+    },
+    {
+     "id": "verbs.10.e",
+     "en": "I sleep",
+     "script": "أرقد",
+     "rom": "argid",
+     "tip": "Gulf \"I sleep\". Emirati q → g."
+    }
+   ]
+  },
+  {
+   "id": "talk",
+   "title": "Small talk",
+   "items": [
+    {
+     "id": "talk.0.e",
+     "en": "I love you",
+     "script": "أحبك",
+     "rom": "aḥibbak",
+     "tip": "To a woman: aḥibbich."
+    },
+    {
+     "id": "talk.1.e",
+     "en": "I'm tired",
+     "script": "تعبان",
+     "rom": "taʿbān",
+     "tip": "A woman says taʿbāna."
+    },
+    {
+     "id": "talk.2.e",
+     "en": "Very good",
+     "script": "وايد زين",
+     "rom": "wāyed zēn",
+     "tip": "zēn = good. Wāyed zēn = really good."
+    },
+    {
+     "id": "talk.3.e",
+     "en": "No problem",
+     "script": "ما عليه",
+     "rom": "mā ʿalēh",
+     "tip": "\"Never mind / no problem\"."
+    },
+    {
+     "id": "talk.4.e",
+     "en": "Of course",
+     "script": "أكيد",
+     "rom": "akīd",
+     "tip": ""
+    },
+    {
+     "id": "talk.5.e",
+     "en": "Really?",
+     "script": "صدق؟",
+     "rom": "ṣidg?",
+     "tip": ""
+    },
+    {
+     "id": "talk.6.e",
+     "en": "God willing",
+     "script": "إن شاء الله",
+     "rom": "in shāʾ allāh",
+     "tip": ""
+    },
+    {
+     "id": "talk.7.e",
+     "en": "Congratulations",
+     "script": "مبروك",
+     "rom": "mabrūk",
+     "tip": ""
+    },
+    {
+     "id": "talk.8.e",
+     "en": "Happy Eid",
+     "script": "عيدكم مبارك",
+     "rom": "ʿīdkum mubārak",
+     "tip": "Also: ʿasākum min ʿawwādah (\"may you see it again\")."
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "Time",
+   "items": [
+    {
+     "id": "time.0.e",
+     "en": "Today",
+     "script": "اليوم",
+     "rom": "il-yōm",
+     "tip": ""
+    },
+    {
+     "id": "time.1.e",
+     "en": "Tomorrow",
+     "script": "باكر",
+     "rom": "bāchir",
+     "tip": "Emirati tomorrow. Classic k → ch."
+    },
+    {
+     "id": "time.2.e",
+     "en": "Yesterday",
+     "script": "البارحة",
+     "rom": "il-bārḥa",
+     "tip": "Gulf yesterday."
+    },
+    {
+     "id": "time.3.e",
+     "en": "Now",
+     "script": "الحين",
+     "rom": "il-ḥīn",
+     "tip": "Gulf \"now\"."
+    },
+    {
+     "id": "time.4.e",
+     "en": "Morning",
+     "script": "الصبح",
+     "rom": "iṣ-ṣubḥ",
+     "tip": ""
+    },
+    {
+     "id": "time.5.e",
+     "en": "Night",
+     "script": "الليل",
+     "rom": "il-lēl",
+     "tip": ""
+    },
+    {
+     "id": "time.6.e",
+     "en": "Day",
+     "script": "يوم",
+     "rom": "yōm",
+     "tip": ""
+    },
+    {
+     "id": "time.7.e",
+     "en": "Week",
+     "script": "أسبوع",
+     "rom": "usbūʿ",
+     "tip": ""
+    },
+    {
+     "id": "time.8.e",
+     "en": "Good morning",
+     "script": "صباح الخير",
+     "rom": "ṣabāḥ il-khēr",
+     "tip": "Reply: ṣabāḥ in-nūr."
+    },
+    {
+     "id": "time.9.e",
+     "en": "Good night",
+     "script": "تصبح على خير",
+     "rom": "tiṣbaḥ ʿala khēr",
+     "tip": "To a woman: tiṣbaḥīn ʿala khēr."
+    }
+   ]
+  },
+  {
+   "id": "num2",
+   "title": "Bigger numbers",
+   "items": [
+    {
+     "id": "num2.0.e",
+     "en": "Eleven",
+     "script": "إحدعش",
+     "rom": "iḥdaʿash",
+     "tip": ""
+    },
+    {
+     "id": "num2.1.e",
+     "en": "Twelve",
+     "script": "اثنعش",
+     "rom": "ithnaʿash",
+     "tip": ""
+    },
+    {
+     "id": "num2.2.e",
+     "en": "Fifteen",
+     "script": "خمسطعش",
+     "rom": "khamsṭaʿash",
+     "tip": ""
+    },
+    {
+     "id": "num2.3.e",
+     "en": "Twenty-five",
+     "script": "خمسة وعشرين",
+     "rom": "khamsa w ʿishrīn",
+     "tip": ""
+    },
+    {
+     "id": "num2.4.e",
+     "en": "Thirty",
+     "script": "ثلاثين",
+     "rom": "thalāthīn",
+     "tip": ""
+    },
+    {
+     "id": "num2.5.e",
+     "en": "Forty",
+     "script": "أربعين",
+     "rom": "arbaʿīn",
+     "tip": ""
+    },
+    {
+     "id": "num2.6.e",
+     "en": "Fifty",
+     "script": "خمسين",
+     "rom": "khamsīn",
+     "tip": ""
+    },
+    {
+     "id": "num2.7.e",
+     "en": "Sixty",
+     "script": "ستين",
+     "rom": "sittīn",
+     "tip": ""
+    },
+    {
+     "id": "num2.8.e",
+     "en": "Seventy",
+     "script": "سبعين",
+     "rom": "sabʿīn",
+     "tip": ""
+    },
+    {
+     "id": "num2.9.e",
+     "en": "Eighty",
+     "script": "ثمانين",
+     "rom": "thamānīn",
+     "tip": ""
+    },
+    {
+     "id": "num2.10.e",
+     "en": "Ninety",
+     "script": "تسعين",
+     "rom": "tisʿīn",
+     "tip": ""
+    },
+    {
+     "id": "num2.11.e",
+     "en": "Thousand",
+     "script": "ألف",
+     "rom": "alf",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "days",
+   "title": "Days & dates",
+   "items": [
+    {
+     "id": "days.0.e",
+     "en": "Saturday",
+     "script": "السبت",
+     "rom": "is-sabt",
+     "tip": ""
+    },
+    {
+     "id": "days.1.e",
+     "en": "Sunday",
+     "script": "الأحد",
+     "rom": "il-aḥad",
+     "tip": ""
+    },
+    {
+     "id": "days.2.e",
+     "en": "Monday",
+     "script": "الاثنين",
+     "rom": "il-ithnēn",
+     "tip": ""
+    },
+    {
+     "id": "days.3.e",
+     "en": "Tuesday",
+     "script": "الثلاثاء",
+     "rom": "ith-thalātha",
+     "tip": ""
+    },
+    {
+     "id": "days.4.e",
+     "en": "Wednesday",
+     "script": "الأربعاء",
+     "rom": "il-arbaʿa",
+     "tip": ""
+    },
+    {
+     "id": "days.5.e",
+     "en": "Thursday",
+     "script": "الخميس",
+     "rom": "il-khamīs",
+     "tip": ""
+    },
+    {
+     "id": "days.6.e",
+     "en": "Friday",
+     "script": "الجمعة",
+     "rom": "il-yumʿa",
+     "tip": "Emirati j → y: jumʿa becomes yumʿa."
+    },
+    {
+     "id": "days.7.e",
+     "en": "Month",
+     "script": "شهر",
+     "rom": "shahar",
+     "tip": ""
+    },
+    {
+     "id": "days.8.e",
+     "en": "Year",
+     "script": "سنة",
+     "rom": "sana",
+     "tip": ""
+    },
+    {
+     "id": "days.9.e",
+     "en": "What day is it today?",
+     "script": "شو اليوم؟",
+     "rom": "shu il-yōm?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "title": "Colours",
+   "items": [
+    {
+     "id": "colour.0.e",
+     "en": "Red",
+     "script": "أحمر",
+     "rom": "aḥmar",
+     "tip": ""
+    },
+    {
+     "id": "colour.1.e",
+     "en": "Green",
+     "script": "أخضر",
+     "rom": "akhḍar",
+     "tip": ""
+    },
+    {
+     "id": "colour.2.e",
+     "en": "Blue",
+     "script": "أزرق",
+     "rom": "azrag",
+     "tip": "Emirati q → g."
+    },
+    {
+     "id": "colour.3.e",
+     "en": "Black",
+     "script": "أسود",
+     "rom": "aswad",
+     "tip": ""
+    },
+    {
+     "id": "colour.4.e",
+     "en": "White",
+     "script": "أبيض",
+     "rom": "abyaḍ",
+     "tip": ""
+    },
+    {
+     "id": "colour.5.e",
+     "en": "Yellow",
+     "script": "أصفر",
+     "rom": "aṣfar",
+     "tip": ""
+    },
+    {
+     "id": "colour.6.e",
+     "en": "Brown",
+     "script": "بني",
+     "rom": "bunnī",
+     "tip": ""
+    },
+    {
+     "id": "colour.7.e",
+     "en": "What colour is it?",
+     "script": "شو لونه؟",
+     "rom": "shu lōnah?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "Body & health",
+   "items": [
+    {
+     "id": "body.0.e",
+     "en": "Head",
+     "script": "راس",
+     "rom": "rās",
+     "tip": ""
+    },
+    {
+     "id": "body.1.e",
+     "en": "Eye",
+     "script": "عين",
+     "rom": "ʿēn",
+     "tip": ""
+    },
+    {
+     "id": "body.2.e",
+     "en": "Ear",
+     "script": "إذن",
+     "rom": "idhin",
+     "tip": ""
+    },
+    {
+     "id": "body.3.e",
+     "en": "Mouth",
+     "script": "فم",
+     "rom": "fam",
+     "tip": ""
+    },
+    {
+     "id": "body.4.e",
+     "en": "Hand",
+     "script": "إيد",
+     "rom": "īd",
+     "tip": ""
+    },
+    {
+     "id": "body.5.e",
+     "en": "Foot / leg",
+     "script": "ريل",
+     "rom": "rīl",
+     "tip": "From rijl: Emirati j → y."
+    },
+    {
+     "id": "body.6.e",
+     "en": "Heart",
+     "script": "قلب",
+     "rom": "galb",
+     "tip": ""
+    },
+    {
+     "id": "body.7.e",
+     "en": "Stomach",
+     "script": "بطن",
+     "rom": "baṭin",
+     "tip": ""
+    },
+    {
+     "id": "body.8.e",
+     "en": "Tooth",
+     "script": "ضرس",
+     "rom": "ḍirs",
+     "tip": ""
+    },
+    {
+     "id": "body.9.e",
+     "en": "I'm sick",
+     "script": "أنا مريض",
+     "rom": "ana marīḍ",
+     "tip": "A woman says marīḍa."
+    },
+    {
+     "id": "body.10.e",
+     "en": "My head hurts",
+     "script": "راسي يعورني",
+     "rom": "rāsī yʿawwirnī",
+     "tip": "Literally \"my head is hurting me\"."
+    },
+    {
+     "id": "body.11.e",
+     "en": "Doctor",
+     "script": "دكتور",
+     "rom": "daktūr",
+     "tip": ""
+    },
+    {
+     "id": "body.12.e",
+     "en": "Hospital",
+     "script": "مستشفى",
+     "rom": "mustashfa",
+     "tip": ""
+    },
+    {
+     "id": "body.13.e",
+     "en": "Medicine",
+     "script": "دوا",
+     "rom": "dawā",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "Weather & seasons",
+   "items": [
+    {
+     "id": "weather.0.e",
+     "en": "Weather",
+     "script": "الجو",
+     "rom": "il-jaw",
+     "tip": ""
+    },
+    {
+     "id": "weather.1.e",
+     "en": "Hot",
+     "script": "حر",
+     "rom": "ḥarr",
+     "tip": ""
+    },
+    {
+     "id": "weather.2.e",
+     "en": "Cold",
+     "script": "برد",
+     "rom": "bard",
+     "tip": ""
+    },
+    {
+     "id": "weather.3.e",
+     "en": "Rain",
+     "script": "مطر",
+     "rom": "muṭar",
+     "tip": ""
+    },
+    {
+     "id": "weather.4.e",
+     "en": "Snow",
+     "script": "ثلج",
+     "rom": "thalj",
+     "tip": ""
+    },
+    {
+     "id": "weather.5.e",
+     "en": "Sun",
+     "script": "شمس",
+     "rom": "shams",
+     "tip": ""
+    },
+    {
+     "id": "weather.6.e",
+     "en": "Wind",
+     "script": "هوا",
+     "rom": "hawa",
+     "tip": ""
+    },
+    {
+     "id": "weather.7.e",
+     "en": "It's cold today",
+     "script": "اليوم برد",
+     "rom": "il-yōm bard",
+     "tip": ""
+    },
+    {
+     "id": "weather.8.e",
+     "en": "It's raining",
+     "script": "الدنيا تمطر",
+     "rom": "id-dinya tmaṭṭir",
+     "tip": "Literally \"the world is raining\"."
+    },
+    {
+     "id": "weather.9.e",
+     "en": "Spring",
+     "script": "ربيع",
+     "rom": "rabīʿ",
+     "tip": ""
+    },
+    {
+     "id": "weather.10.e",
+     "en": "Summer",
+     "script": "قيظ",
+     "rom": "giyḍ",
+     "tip": "The fierce Emirati summer heat."
+    },
+    {
+     "id": "weather.11.e",
+     "en": "Autumn",
+     "script": "خريف",
+     "rom": "kharīf",
+     "tip": ""
+    },
+    {
+     "id": "weather.12.e",
+     "en": "Winter",
+     "script": "شتا",
+     "rom": "shita",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "title": "Directions & travel",
+   "items": [
+    {
+     "id": "travel.0.e",
+     "en": "Right",
+     "script": "يمين",
+     "rom": "yamīn",
+     "tip": ""
+    },
+    {
+     "id": "travel.1.e",
+     "en": "Left",
+     "script": "يسار",
+     "rom": "yasār",
+     "tip": ""
+    },
+    {
+     "id": "travel.2.e",
+     "en": "Straight ahead",
+     "script": "سيدا",
+     "rom": "sīda",
+     "tip": "Gulf \"straight ahead\". You will hear it from every taxi driver."
+    },
+    {
+     "id": "travel.3.e",
+     "en": "Here",
+     "script": "هني",
+     "rom": "hini",
+     "tip": "Emirati \"here\"."
+    },
+    {
+     "id": "travel.4.e",
+     "en": "There",
+     "script": "هناك",
+     "rom": "hnāk",
+     "tip": ""
+    },
+    {
+     "id": "travel.5.e",
+     "en": "Near",
+     "script": "قريب",
+     "rom": "garīb",
+     "tip": ""
+    },
+    {
+     "id": "travel.6.e",
+     "en": "Far",
+     "script": "بعيد",
+     "rom": "baʿīd",
+     "tip": ""
+    },
+    {
+     "id": "travel.7.e",
+     "en": "Go right",
+     "script": "لف يمين",
+     "rom": "liff yamīn",
+     "tip": ""
+    },
+    {
+     "id": "travel.8.e",
+     "en": "Car",
+     "script": "سيارة",
+     "rom": "sayyāra",
+     "tip": ""
+    },
+    {
+     "id": "travel.9.e",
+     "en": "Plane",
+     "script": "طيارة",
+     "rom": "ṭayyāra",
+     "tip": ""
+    },
+    {
+     "id": "travel.10.e",
+     "en": "Ticket",
+     "script": "تذكرة",
+     "rom": "tadhkara",
+     "tip": ""
+    },
+    {
+     "id": "travel.11.e",
+     "en": "I'm going to Kabul",
+     "script": "أنا رايح كابل",
+     "rom": "ana rāyiḥ kābul",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "title": "Shopping",
+   "items": [
+    {
+     "id": "shop.0.e",
+     "en": "Money",
+     "script": "بيزات",
+     "rom": "bēzāt",
+     "tip": "Emirati for money."
+    },
+    {
+     "id": "shop.1.e",
+     "en": "Price",
+     "script": "سعر",
+     "rom": "siʿr",
+     "tip": ""
+    },
+    {
+     "id": "shop.2.e",
+     "en": "Expensive",
+     "script": "غالي",
+     "rom": "ghālī",
+     "tip": ""
+    },
+    {
+     "id": "shop.3.e",
+     "en": "Cheap",
+     "script": "رخيص",
+     "rom": "rkhīṣ",
+     "tip": ""
+    },
+    {
+     "id": "shop.4.e",
+     "en": "Too expensive!",
+     "script": "وايد غالي!",
+     "rom": "wāyed ghālī!",
+     "tip": ""
+    },
+    {
+     "id": "shop.5.e",
+     "en": "Bring the price down a little",
+     "script": "نزل شوي",
+     "rom": "nazzil shway",
+     "tip": "\"Bring it down a bit.\""
+    },
+    {
+     "id": "shop.6.e",
+     "en": "Do you have …?",
+     "script": "عندك …؟",
+     "rom": "ʿindak …?",
+     "tip": ""
+    },
+    {
+     "id": "shop.7.e",
+     "en": "I'll take it",
+     "script": "باخذه",
+     "rom": "bākhdha",
+     "tip": ""
+    },
+    {
+     "id": "shop.8.e",
+     "en": "Clothes",
+     "script": "هدوم",
+     "rom": "hdūm",
+     "tip": "Gulf \"clothes\"."
+    },
+    {
+     "id": "shop.9.e",
+     "en": "Shoes",
+     "script": "نعال",
+     "rom": "niʿāl",
+     "tip": "Sandals: the everyday Emirati footwear."
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Work & study",
+   "items": [
+    {
+     "id": "work.0.e",
+     "en": "Work",
+     "script": "شغل",
+     "rom": "shughul",
+     "tip": ""
+    },
+    {
+     "id": "work.1.e",
+     "en": "Teacher",
+     "script": "مدرس",
+     "rom": "mudarris",
+     "tip": ""
+    },
+    {
+     "id": "work.2.e",
+     "en": "Student",
+     "script": "طالب",
+     "rom": "ṭālib",
+     "tip": ""
+    },
+    {
+     "id": "work.3.e",
+     "en": "University",
+     "script": "جامعة",
+     "rom": "jāmʿa",
+     "tip": ""
+    },
+    {
+     "id": "work.4.e",
+     "en": "Book",
+     "script": "كتاب",
+     "rom": "kitāb",
+     "tip": ""
+    },
+    {
+     "id": "work.5.e",
+     "en": "Pen",
+     "script": "قلم",
+     "rom": "galam",
+     "tip": ""
+    },
+    {
+     "id": "work.6.e",
+     "en": "Office",
+     "script": "مكتب",
+     "rom": "maktab",
+     "tip": ""
+    },
+    {
+     "id": "work.7.e",
+     "en": "What do you do?",
+     "script": "شو تشتغل؟",
+     "rom": "shu tishtaghil?",
+     "tip": ""
+    },
+    {
+     "id": "work.8.e",
+     "en": "I'm a university student",
+     "script": "أنا طالب جامعة",
+     "rom": "ana ṭālib jāmʿa",
+     "tip": ""
+    },
+    {
+     "id": "work.9.e",
+     "en": "I work in an office",
+     "script": "أشتغل في مكتب",
+     "rom": "ashtaghil fi maktab",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "occasion",
+   "title": "Occasions & faith",
+   "items": [
+    {
+     "id": "occasion.0.e",
+     "en": "Wedding",
+     "script": "عرس",
+     "rom": "ʿirs",
+     "tip": ""
+    },
+    {
+     "id": "occasion.1.e",
+     "en": "Engagement",
+     "script": "خطوبة",
+     "rom": "khṭūba",
+     "tip": ""
+    },
+    {
+     "id": "occasion.2.e",
+     "en": "Guest",
+     "script": "ضيف",
+     "rom": "ḍēf",
+     "tip": ""
+    },
+    {
+     "id": "occasion.3.e",
+     "en": "Prayer",
+     "script": "صلاة",
+     "rom": "ṣalāh",
+     "tip": ""
+    },
+    {
+     "id": "occasion.4.e",
+     "en": "Fasting",
+     "script": "صيام",
+     "rom": "ṣiyām",
+     "tip": ""
+    },
+    {
+     "id": "occasion.5.e",
+     "en": "May God forgive him/her (condolence)",
+     "script": "الله يرحمه",
+     "rom": "allah yirḥamah",
+     "tip": "For a woman: allah yirḥamha."
+    },
+    {
+     "id": "occasion.6.e",
+     "en": "Happy New Year (Nawrōz)",
+     "script": "كل عام وانتوا بخير",
+     "rom": "kill ʿām w intū bkhēr",
+     "tip": "The general wish for any new year or holiday."
+    },
+    {
+     "id": "occasion.7.e",
+     "en": "Wedding congratulations",
+     "script": "ألف مبروك",
+     "rom": "alf mabrūk",
+     "tip": "\"A thousand congratulations\"."
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "title": "Feelings",
+   "items": [
+    {
+     "id": "feel.0.e",
+     "en": "I'm happy",
+     "script": "مستانس",
+     "rom": "mistānis",
+     "tip": "Gulf \"happy, having a good time\"."
+    },
+    {
+     "id": "feel.1.e",
+     "en": "I'm sad",
+     "script": "زعلان",
+     "rom": "zaʿlān",
+     "tip": "Upset or sad."
+    },
+    {
+     "id": "feel.2.e",
+     "en": "I'm angry",
+     "script": "معصب",
+     "rom": "mʿaṣṣib",
+     "tip": "Gulf \"angry\"."
+    },
+    {
+     "id": "feel.3.e",
+     "en": "I'm scared",
+     "script": "خايف",
+     "rom": "khāyif",
+     "tip": ""
+    },
+    {
+     "id": "feel.4.e",
+     "en": "I'm worried",
+     "script": "قلقان",
+     "rom": "galgān",
+     "tip": ""
+    },
+    {
+     "id": "feel.5.e",
+     "en": "Don't worry",
+     "script": "لا تشيل هم",
+     "rom": "lā tshīl ham",
+     "tip": "Literally \"don't carry worry\"."
+    },
+    {
+     "id": "feel.6.e",
+     "en": "I'm bored",
+     "script": "طفشان",
+     "rom": "ṭafshān",
+     "tip": "Gulf \"bored, fed up\"."
+    }
+   ]
+  }
+ ]
+}

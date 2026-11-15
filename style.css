@@ -1,0 +1,52 @@
+:root{
+  --bg:#0C1121; --card:#151C35; --sunk:#1B2240; --ink:#E7E9F2; --muted:#9AA2C0; --line:#283153;
+  --red:#C8344F; --red-ink:#fff; --gold:#F2C46B; --green:#2F8A5B;
+  --display:'Big Shoulders Display',Impact,sans-serif; --text:'Schibsted Grotesk',system-ui,sans-serif;
+  --ar:'Noto Naskh Arabic','Geeza Pro',serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 var(--text);min-height:100vh;
+  padding:env(safe-area-inset-top) 16px calc(env(safe-area-inset-bottom) + 24px)}
+button{font:inherit;color:inherit;touch-action:manipulation;cursor:pointer}
+[hidden]{display:none!important}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:560px;margin:0 auto;padding:16px 0}
+.brand{font:900 26px/1 var(--display);text-transform:uppercase;letter-spacing:.01em;color:var(--red);text-decoration:none}
+.brand span{color:var(--ink)}
+.lang-tag{font:700 12px/1 var(--text);text-transform:uppercase;letter-spacing:.12em;padding:8px 12px;border-radius:999px;background:var(--sunk)}
+main{max-width:560px;margin:0 auto}
+h1,h2{font:900 40px/0.95 var(--display);text-transform:uppercase;margin:8px 0 12px}
+h2{font-size:30px}
+.muted{color:var(--muted)}
+.eyebrow{font:700 12px/1 var(--text);text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:16px 0 6px}
+.list{display:grid;gap:10px;margin:16px 0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;min-height:60px}
+.row b{font:800 22px/1 var(--display);text-transform:uppercase}
+.row .count{font-weight:700;color:var(--muted);white-space:nowrap}
+.row.done .count{color:var(--gold)}
+.big-link{display:block;text-decoration:none;color:inherit}
+.bar{height:6px;border-radius:6px;background:var(--sunk);overflow:hidden;margin:4px 0 16px}
+.bar i{display:block;height:100%;background:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 18px;text-align:center;margin:12px 0}
+.card .en{font:800 30px/1.05 var(--display);text-transform:uppercase}
+.card .script{font:600 34px/1.6 var(--ar);margin:14px 0 2px}
+.card .rom{font-style:italic;color:var(--muted);font-size:18px}
+.card .tip{font-size:14px;color:var(--muted);border-top:1px dashed var(--line);margin-top:14px;padding-top:12px}
+.state{font-weight:700;min-height:24px;text-align:center;margin:8px 0}
+.state.rec{color:var(--red)} .state.kept{color:var(--gold)}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{border:1px solid var(--line);background:var(--sunk);border-radius:14px;min-height:52px;padding:10px 14px;font-weight:700}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.primary{background:var(--red);border-color:var(--red);color:var(--red-ink)}
+.btn.go{background:var(--green);border-color:var(--green);color:#fff}
+.btn.wide{grid-column:1/-1}
+.rec-btn{grid-column:1/-1;min-height:72px;font:900 24px/1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.rec-btn.on{background:#fff;color:var(--red);border-color:#fff;animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(200,52,79,.35)}}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.nav .btn{flex:1}
+.note{background:var(--sunk);border-radius:14px;padding:12px 14px;font-size:14px;margin:12px 0}
+.note.err{background:#3A1220;color:#FFD3DC}
+.send{margin-top:20px}
